@@ -1,5 +1,18 @@
 # Florian Bruniaux
 
+<table>
+  <tr>
+    <td width="148">
+      <a href="https://clauders.com/leaders/florian-bruniaux/"><img src="assets/claude-community-ambassador-paris.png" width="132" height="132" alt="Official Claude Community Ambassador · Florian Bruniaux · Paris, France" /></a>
+    </td>
+    <td>
+      <strong>Official Claude Community Ambassador · Paris</strong><br />
+      Sharing practical ways to work with Claude through open-source guides and community work.<br />
+      <a href="https://clauders.com/leaders/florian-bruniaux/">View my Ambassador profile &#8599;</a>
+    </td>
+  </tr>
+</table>
+
 [![Hands-on Fractional Chief AI Officer. From AI strategy to code. Harness and context engineering.](./assets/github-profile-banner.png)](https://www.florian.bruniaux.com/)
 
 I’m a hands-on Fractional Chief AI Officer and former CTO, CTPO and VP Engineering. I help leaders choose where to invest in AI, then work directly with engineering and product teams in their repositories.
