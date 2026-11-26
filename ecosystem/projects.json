@@ -264,6 +264,7 @@
       "icon": "📊",
       "github": "https://github.com/FlorianBruniaux/ccboard",
       "website": "https://ccboard.bruniaux.com/",
+      "profile_link": "website",
       "landing_featured": true,
       "managed_readme": true,
       "relations": [
@@ -280,7 +281,8 @@
         {
           "project": "claude-code-guide",
           "label": "Learn with",
-          "reason": "connect observed signals to the guide's observability practices."
+          "reason": "connect observed signals to the guide's observability practices.",
+          "url": "https://cc.bruniaux.com/guide/observability/#why-monitor-sessions"
         },
         {
           "project": "cc-copilot-bridge",
@@ -434,6 +436,7 @@
       "icon": "📚",
       "github": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide",
       "website": "https://cc.bruniaux.com/",
+      "profile_link": "website",
       "landing_featured": false,
       "managed_readme": true,
       "relations": [

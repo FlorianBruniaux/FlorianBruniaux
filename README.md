@@ -158,7 +158,7 @@ Inspect sessions, worktrees, and tool usage.
 
 | Project | Use it when | Format |
 |---|---|---|
-| **[CCBoard](https://github.com/FlorianBruniaux/ccboard)** · [ccboard.bruniaux.com](https://ccboard.bruniaux.com/)<br><kbd>Observability</kbd> <kbd>Session Analytics</kbd> <kbd>Monitoring</kbd> | You need a complete visual overview of sessions, activity, and analytics. | TUI + Web |
+| **[CCBoard](https://ccboard.bruniaux.com/)** · [GitHub](https://github.com/FlorianBruniaux/ccboard)<br><kbd>Observability</kbd> <kbd>Session Analytics</kbd> <kbd>Monitoring</kbd> | You need a complete visual overview of sessions, activity, and analytics. | TUI + Web |
 | **[CC-Sessions](https://github.com/FlorianBruniaux/cc-sessions)**<br><kbd>Session Search</kbd> <kbd>Local-first</kbd> <kbd>Knowledge Retrieval</kbd> | You need a fast zero-dependency CLI for finding prior decisions or commands. | CLI |
 | **[cc-skill-usage](https://github.com/FlorianBruniaux/cc-skill-usage)**<br><kbd>Skill Analytics</kbd> <kbd>Local-first</kbd> <kbd>Observability</kbd> | You need to distinguish real Skill tool calls from prose mentions. | CLI |
 | **[Worktree Sweep](https://github.com/FlorianBruniaux/wt-sweep)** · [wt-sweep.bruniaux.com](https://wt-sweep.bruniaux.com/)<br><kbd>Git Worktrees</kbd> <kbd>Integration Evidence</kbd> <kbd>Read-only</kbd> | You need to inventory Git worktrees and inspect their commits and local files before planning cleanup. Read-only macOS MVP; backup, restore and removal are unavailable. | Rust CLI |
@@ -178,7 +178,7 @@ Choose a learning route for developers or knowledge workers.
 
 | Project | Use it when | Format |
 |---|---|---|
-| **[Claude Code Ultimate Guide](https://github.com/FlorianBruniaux/claude-code-ultimate-guide)** · [cc.bruniaux.com](https://cc.bruniaux.com/)<br><kbd>AI Adoption</kbd> <kbd>Context Engineering</kbd> <kbd>Security</kbd> | You need a maintained reference for architecture, workflows, security, and adoption. | Documentation |
+| **[Claude Code Ultimate Guide](https://cc.bruniaux.com/)** · [GitHub](https://github.com/FlorianBruniaux/claude-code-ultimate-guide)<br><kbd>AI Adoption</kbd> <kbd>Context Engineering</kbd> <kbd>Security</kbd> | You need a maintained reference for architecture, workflows, security, and adoption. | Documentation |
 | **[Claude Cowork Guide](https://github.com/FlorianBruniaux/claude-cowork-guide)** · [cowork.bruniaux.com](https://cowork.bruniaux.com/)<br><kbd>AI Adoption</kbd> <kbd>Knowledge Work</kbd> <kbd>Workflows</kbd> | Your work centers on documents, research, analysis, or cross-app tasks rather than software delivery. | Documentation |
 
 ### Research, Discover & Grow

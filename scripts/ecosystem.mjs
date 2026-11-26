@@ -77,6 +77,14 @@ export function validateManifest(manifest) {
       if (relationIds.has(relation.project)) {
         throw new Error(`${project.id} repeats relation ${relation.project}`)
       }
+      if (relation.url !== undefined) {
+        let url
+        try { url = new URL(relation.url) } catch {}
+        if (typeof relation.url !== 'string' || !relation.url.startsWith('https://') || !url || url.protocol !== 'https:' ||
+            url.username || url.password || /[\\\s<>()]/u.test(relation.url)) {
+          throw new Error(`${project.id} relation to ${relation.project} needs a safe HTTPS URL`)
+        }
+      }
       relationIds.add(relation.project)
     }
   }
@@ -224,7 +232,7 @@ export function renderReadme(manifest, projectId, locale = 'en') {
     const reason = french ? relation.reason_fr ?? relation.reason : relation.reason
     const separator = french ? ' :' : ':'
     const name = isSoon(target) ? `${target.name} (soon)` : target.name
-    const link = isSoon(target) ? target.preview_url : target.github
+    const link = relation.url ?? (isSoon(target) ? target.preview_url : target.github)
     return `- **${label} [${name}](${link})**${separator} ${reason}`
   })
 
