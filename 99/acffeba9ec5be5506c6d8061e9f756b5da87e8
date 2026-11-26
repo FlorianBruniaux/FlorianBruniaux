@@ -1,0 +1,30 @@
+scripts/ecosystem.mjs
+  s_f5d4f7633adaed::t_24e87dde0452cf 80-82,84-87,235
+  s_f5d4f7633adaed::t_89c0d622cf59ef 83
+ecosystem/projects.json
+  s_f5d4f7633adaed::t_c6d3e609fb2a5e 284-285
+  s_f5d4f7633adaed::t_796f5e54cf6c17 267,439
+README.md
+  s_f5d4f7633adaed::t_c6d3e609fb2a5e 161,181
+tests/relation-links.test.mjs
+  s_f5d4f7633adaed::t_34c5c4410519b7 21
+  s_f5d4f7633adaed::t_4b8be3af66489b 1-20,22-27
+ecosystem/README.md
+  s_f5d4f7633adaed::t_9e29d9258160f9 1-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "99acffeba9ec5be5506c6d8061e9f756b5da87e8",
+  "prompts": {},
+  "sessions": {
+    "s_f5d4f7633adaed": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21733-83bc-7eb3-8496-5e8609b7af25",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Florian BRUNIAUX <florian@bruniaux.com>"
+    }
+  }
+}
