@@ -47,9 +47,10 @@ test('profile output renders controlled facets as badges', () => {
   assert.doesNotMatch(output, /<kbd>AI<\/kbd>/)
 })
 
-test('profile output spotlights Search Console MCP and its landing', () => {
+test('profile output spotlights DPR with its alpha scope', () => {
   const output = renderProfile(manifest)
 
-  assert.match(output, /Project spotlight: \[Search Console MCP\]\(https:\/\/search-console\.bruniaux\.com\/\)/)
-  assert.match(output, /Google Search Console and Bing Webmaster Tools/)
+  assert.match(output, /Project spotlight: \[Deterministic Playbook Runner\]\(https:\/\/github\.com\/FlorianBruniaux\/deterministic-playbook-runner\)/)
+  assert.match(output, /Alpha for local files on macOS/)
 })
+

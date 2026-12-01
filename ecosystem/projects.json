@@ -67,6 +67,25 @@
       ]
     },
     {
+      "id": "deterministic-playbook-runner",
+      "name": "Deterministic Playbook Runner",
+      "route": "build-run",
+      "description": "Run approved Markdown file workflows with a deterministic Python engine, isolated workers and verified execution receipts. Alpha for local files on macOS.",
+      "use_when": "You need to execute reviewed file workflows with approval, ordered operations and checked results. Alpha for local files on macOS.",
+      "format": "Python CLI",
+      "tags": [
+        "Playbooks",
+        "Execution Evidence",
+        "Local Files"
+      ],
+      "icon": "⚙️",
+      "github": "https://github.com/FlorianBruniaux/deterministic-playbook-runner",
+      "website": null,
+      "landing_featured": false,
+      "managed_readme": false,
+      "relations": []
+    },
+    {
       "id": "agent-router",
       "name": "Agent Router",
       "route": "build-run",
@@ -581,7 +600,7 @@
       "id": "starmapper",
       "name": "StarMapper",
       "route": "research-discover-grow",
-      "description": "Map the geography of a GitHub repository's stargazers.",
+      "description": "Explore archived GitHub stargazer maps and map repository contributors.",
       "use_when": "You want an interactive view of repository audience and geographic reach.",
       "format": "Web app",
       "tags": ["GitHub Discovery", "Audience", "Visualization"],

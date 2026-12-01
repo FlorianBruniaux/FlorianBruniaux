@@ -212,7 +212,7 @@ export function renderProfile(manifest) {
     '',
     renderProfileMap(manifest),
     '',
-    '> **Project spotlight: [Search Console MCP](https://search-console.bruniaux.com/).** Connect Claude, Codex, and other MCP clients to Google Search Console and Bing Webmaster Tools through 81 structured tools. [View the repository](https://github.com/FlorianBruniaux/google-search-console-mcp).',
+    '> **Project spotlight: [Deterministic Playbook Runner](https://github.com/FlorianBruniaux/deterministic-playbook-runner).** Run reviewed Markdown file workflows with operator approval and verified execution receipts. Alpha for local files on macOS.',
     '',
     ...sections.flatMap((section, index) => index === 0 ? [section] : ['', section]),
   ].join('\n')
@@ -347,3 +347,4 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
     process.exitCode = 1
   }
 }
+
