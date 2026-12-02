@@ -1,0 +1,23 @@
+tests/ecosystem.test.mjs
+  s_50346d5659eae0::t_0d472121d5375c 252
+ecosystem/projects.json
+  s_50346d5659eae0::t_0d472121d5375c 72,84
+README.md
+  s_50346d5659eae0::t_0d472121d5375c 127,131,177
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "499c96f9d7733fe040e39a66b4d7083620d1d0f2",
+  "prompts": {},
+  "sessions": {
+    "s_50346d5659eae0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22ba5-d1f9-7a31-b97a-bed678369df0",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Florian BRUNIAUX <florian@bruniaux.com>"
+    }
+  }
+}
