@@ -124,11 +124,11 @@ flowchart TB
   accDescr: Five routes connect the ecosystem hub to all 21 projects
   hub(["AI engineering ecosystem"])
   hub --> build_run["01 · Build & Run"]
-  build_run --> build_run_projects["CC-Copilot Bridge<br/>Deterministic Playbook Runner<br/>Agent Router<br/>Agent Router core<br/>claude-code-plugins<br/>ctxharness<br/>flow-lean<br/>RTK"]
+  build_run --> build_run_projects["CC-Copilot Bridge<br/>Agent Router<br/>Agent Router core<br/>claude-code-plugins<br/>ctxharness<br/>flow-lean<br/>RTK"]
   hub --> observe_improve["02 · Observe & Improve"]
   observe_improve --> observe_improve_projects["CCBoard<br/>CC-Sessions<br/>cc-skill-usage<br/>Worktree Sweep"]
   hub --> secure_validate["03 · Secure & Validate"]
-  secure_validate --> secure_validate_projects["agentsec-triage<br/>dep-scope"]
+  secure_validate --> secure_validate_projects["Deterministic Playbook Runner<br/>agentsec-triage<br/>dep-scope"]
   hub --> learn_adopt["04 · Learn & Adopt"]
   learn_adopt --> learn_adopt_projects["Claude Code Ultimate Guide<br/>Claude Cowork Guide"]
   hub --> research_discover_grow["05 · Research, Discover & Grow"]
@@ -150,7 +150,6 @@ Build, connect, and operate agentic workflows.
 | Project | Use it when | Format |
 |---|---|---|
 | **[CC-Copilot Bridge](https://github.com/FlorianBruniaux/cc-copilot-bridge)** · [ccbridge.bruniaux.com](https://ccbridge.bruniaux.com/)<br><kbd>Provider Routing</kbd> <kbd>Local AI</kbd> <kbd>Context Engineering</kbd> | You need to change the model provider behind a Claude Code workflow. | CLI router |
-| **[Deterministic Playbook Runner](https://github.com/FlorianBruniaux/deterministic-playbook-runner)**<br><kbd>Playbooks</kbd> <kbd>Execution Evidence</kbd> <kbd>Local Files</kbd> | You need to execute reviewed file workflows with approval, ordered operations and checked results. Alpha for local files on macOS. | Python CLI |
 | **[Agent Router](https://github.com/FlorianBruniaux/agent-router)**<br><kbd>Model Routing</kbd> <kbd>Cost Control</kbd> <kbd>Agent Workflows</kbd> | Planning, execution and verification should run on different models within a budget, with a decision you can review and replay. Experimental; no measured cost gain is claimed yet. | CLI |
 | **[Agent Router core](https://github.com/FlorianBruniaux/agent-router-core)**<br><kbd>Model Routing</kbd> <kbd>Supply Chain</kbd> <kbd>Rust</kbd> | You want to build the provider-neutral Rust routing CLI from a fixed snapshot with its distribution inventory, SBOM and licence records. Published on 2026-10-22 and not synchronized with the Agent Router repository. | Rust source |
 | **[claude-code-plugins](https://github.com/FlorianBruniaux/claude-code-plugins)**<br><kbd>Agent Extensions</kbd> <kbd>Workflow Automation</kbd> <kbd>Harness</kbd> | You want packaged skills, hooks, agents, and workflows instead of copying files manually. | Plugin collection |
@@ -175,6 +174,7 @@ Reduce risk and verify code or configuration quality.
 
 | Project | Use it when | Format |
 |---|---|---|
+| **[Deterministic Playbook Runner](https://github.com/FlorianBruniaux/deterministic-playbook-runner)**<br><kbd>Playbooks</kbd> <kbd>Execution Evidence</kbd> <kbd>Local Files</kbd> | You need to execute reviewed file workflows with approval, ordered operations and checked results. Alpha for local files on macOS. | Python CLI |
 | **[agentsec-triage](https://github.com/FlorianBruniaux/agentsec-triage)** · [cc.bruniaux.com](https://cc.bruniaux.com/security/)<br><kbd>Security</kbd> <kbd>Supply Chain</kbd> <kbd>Validation</kbd> | You need a deterministic read-only scanner for a documented campaign or compromise signal. | Security CLI |
 | **[dep-scope](https://github.com/FlorianBruniaux/node-dep-scope)** · [npm](https://www.npmjs.com/package/@florianbruniaux/dep-scope)<br><kbd>Dependency Analysis</kbd> <kbd>Code Quality</kbd> <kbd>Validation</kbd> | You need to find unused package surface, duplicates, or native alternatives. | CLI + MCP |
 

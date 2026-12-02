@@ -69,7 +69,7 @@
     {
       "id": "deterministic-playbook-runner",
       "name": "Deterministic Playbook Runner",
-      "route": "build-run",
+      "route": "secure-validate",
       "description": "Run approved Markdown file workflows with a deterministic Python engine, isolated workers and verified execution receipts. Alpha for local files on macOS.",
       "use_when": "You need to execute reviewed file workflows with approval, ordered operations and checked results. Alpha for local files on macOS.",
       "format": "Python CLI",
@@ -81,7 +81,7 @@
       "icon": "⚙️",
       "github": "https://github.com/FlorianBruniaux/deterministic-playbook-runner",
       "website": null,
-      "landing_featured": false,
+      "landing_featured": true,
       "managed_readme": false,
       "relations": []
     },

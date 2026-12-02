@@ -249,7 +249,7 @@ test('landing command writes five routes and 21 projects from the manifest', () 
     assert.match(rendered, /"github": "https:\/\/github\.com\/rtk-ai\/rtk"/)
     assert.match(rendered, /"website": "https:\/\/www\.rtk-ai\.app\/"/)
     assert.equal((rendered.match(/^    "id":/gm) ?? []).length, 26)
-    assert.equal((rendered.match(/"featured": true/g) ?? []).length, 5)
+    assert.equal((rendered.match(/"featured": true/g) ?? []).length, 6)
     assert.match(rendered, /"href": "https:\/\/github\.com\/FlorianBruniaux\/agent-router"/)
     assert.equal((rendered.match(/"status": "soon"/g) ?? []).length, 0)
   } finally {
