@@ -184,31 +184,33 @@ Explore archived GitHub stargazer maps and map contributors by location. New sca
 <!-- BEGIN GENERATED OPEN SOURCE GALAXY -->
 ## Open-source galaxy
 
-Choose a route based on the outcome you need. Each project appears once under its primary route; the labels show its secondary angles.
+[Browse all projects](https://www.florian.bruniaux.com/projects/), including source-available tools and other work.
 
-[Build & Run](#build--run) · [Observe & Improve](#observe--improve) · [Secure & Validate](#secure--validate) · [Learn & Adopt](#learn--adopt) · [Research, Discover & Grow](#research-discover--grow)
+[Build & Run](#build--run) · [Observe & Improve](#observe--improve) · [Secure & Validate](#secure--validate) · [Learn & Adopt](#learn--adopt) · [Research, Discover & Grow](#research-discover--grow) · [Other work](#other-work)
 
 ```mermaid
 flowchart TB
   accTitle: AI engineering ecosystem map
-  accDescr: Five routes connect the ecosystem hub to all 21 projects
+  accDescr: 6 routes connect the ecosystem hub to all 23 projects
   hub(["AI engineering ecosystem"])
   hub --> build_run["01 · Build & Run"]
-  build_run --> build_run_projects["CC-Copilot Bridge<br/>Agent Router<br/>Agent Router core<br/>claude-code-plugins<br/>ctxharness<br/>flow-lean<br/>RTK"]
+  build_run --> build_run_projects["Deterministic Playbook Runner<br/>RTK<br/>Agent Router<br/>cc-copilot-bridge<br/>claude-code-plugins<br/>CTX Harness<br/>flow-lean<br/>cc-copilot-bridge-rs (soon)<br/>Agent Router core"]
   hub --> observe_improve["02 · Observe & Improve"]
-  observe_improve --> observe_improve_projects["CCBoard<br/>CC-Sessions<br/>cc-skill-usage<br/>Worktree Sweep"]
+  observe_improve --> observe_improve_projects["ccboard<br/>cc-skill-usage<br/>cc-sessions<br/>Worktree Sweep"]
   hub --> secure_validate["03 · Secure & Validate"]
-  secure_validate --> secure_validate_projects["Deterministic Playbook Runner<br/>agentsec-triage<br/>dep-scope"]
+  secure_validate --> secure_validate_projects["dep-scope<br/>agentsec-triage"]
   hub --> learn_adopt["04 · Learn & Adopt"]
   learn_adopt --> learn_adopt_projects["Claude Code Ultimate Guide<br/>Claude Cowork Guide"]
   hub --> research_discover_grow["05 · Research, Discover & Grow"]
-  research_discover_grow --> research_discover_grow_projects["yt-insights<br/>Paper Insights<br/>Search Console MCP<br/>StarMapper<br/>github-roast-tpc"]
+  research_discover_grow --> research_discover_grow_projects["Search Console MCP<br/>StarMapper<br/>github-roast-tpc<br/>Paper Insights<br/>yt-insights"]
+  hub --> other_projects["06 · Other work"]
+  other_projects --> other_projects_projects["Bel Étage"]
   classDef hub fill:#f97316,color:#111827,stroke:#fb923c,stroke-width:3px
   classDef route fill:#1f2937,color:#f9fafb,stroke:#94a3b8,stroke-width:2px
   classDef projects fill:#111827,color:#e5e7eb,stroke:#475569
   class hub hub
-  class build_run,observe_improve,secure_validate,learn_adopt,research_discover_grow route
-  class build_run_projects,observe_improve_projects,secure_validate_projects,learn_adopt_projects,research_discover_grow_projects projects
+  class build_run,observe_improve,secure_validate,learn_adopt,research_discover_grow,other_projects route
+  class build_run_projects,observe_improve_projects,secure_validate_projects,learn_adopt_projects,research_discover_grow_projects,other_projects_projects projects
 ```
 
 > **Project spotlight: [Deterministic Playbook Runner](https://github.com/FlorianBruniaux/deterministic-playbook-runner).** Run reviewed Markdown file workflows with operator approval and verified execution receipts. Alpha for local files on macOS.
@@ -217,57 +219,66 @@ flowchart TB
 
 Build, connect, and operate agentic workflows.
 
-| Project | Use it when | Format |
+| Project | Description | Status & format |
 |---|---|---|
-| **[CC-Copilot Bridge](https://github.com/FlorianBruniaux/cc-copilot-bridge)** · [ccbridge.bruniaux.com](https://ccbridge.bruniaux.com/)<br><kbd>Provider Routing</kbd> <kbd>Local AI</kbd> <kbd>Context Engineering</kbd> | You need to change the model provider behind a Claude Code workflow. | CLI router |
-| **[Agent Router](https://github.com/FlorianBruniaux/agent-router)**<br><kbd>Model Routing</kbd> <kbd>Cost Control</kbd> <kbd>Agent Workflows</kbd> | Planning, execution and verification should run on different models within a budget, with a decision you can review and replay. Experimental; no measured cost gain is claimed yet. | CLI |
-| **[Agent Router core](https://github.com/FlorianBruniaux/agent-router-core)**<br><kbd>Model Routing</kbd> <kbd>Supply Chain</kbd> <kbd>Rust</kbd> | You want to build the provider-neutral Rust routing CLI from a fixed snapshot with its distribution inventory, SBOM and licence records. Published on 2026-10-22 and not synchronized with the Agent Router repository. | Rust source |
-| **[claude-code-plugins](https://github.com/FlorianBruniaux/claude-code-plugins)**<br><kbd>Agent Extensions</kbd> <kbd>Workflow Automation</kbd> <kbd>Harness</kbd> | You want packaged skills, hooks, agents, and workflows instead of copying files manually. | Plugin collection |
-| **[ctxharness](https://ctxharness.bruniaux.com/)** · [GitHub](https://github.com/FlorianBruniaux/ctxharness)<br><kbd>Context Engineering</kbd> <kbd>Harness</kbd> <kbd>Validation</kbd> | You need evidence that CLAUDE.md, AGENTS.md, and related context still match the repository. | CLI |
-| **[flow-lean](https://github.com/FlorianBruniaux/flow-lean)**<br><kbd>Context Engineering</kbd> <kbd>Prompting</kbd> <kbd>Token Efficiency</kbd> | You want shorter action-first responses without stacking several overlapping skills. | Claude Code skill |
-| **[RTK](https://github.com/rtk-ai/rtk)** · [rtk-ai.app](https://www.rtk-ai.app/)<br><kbd>Context Engineering</kbd> <kbd>Token Efficiency</kbd> <kbd>Output Control</kbd> | Verbose Git, test, build, or infrastructure output consumes too much context. | CLI proxy |
+| **[Deterministic Playbook Runner](https://github.com/FlorianBruniaux/deterministic-playbook-runner)** · [Overview](https://www.florian.bruniaux.com/projects/deterministic-playbook-runner/)<br><kbd>Playbooks</kbd> <kbd>Execution Evidence</kbd> <kbd>Local Files</kbd> | Run approved Markdown file workflows with a deterministic Python engine, isolated workers and verified execution receipts. Alpha for local files on macOS. | Experimental<br>Python CLI |
+| **[RTK](https://github.com/rtk-ai/rtk)** · [rtk-ai.app](https://www.rtk-ai.app/) · [Overview](https://www.florian.bruniaux.com/projects/rtk/)<br><kbd>Context Engineering</kbd> <kbd>Token Efficiency</kbd> <kbd>Output Control</kbd> | CLI proxy that cuts the tokens in shell command output by 60-90% (project estimate) | Active<br>CLI proxy |
+| **[Agent Router](https://github.com/FlorianBruniaux/agent-router)** · [Overview](https://www.florian.bruniaux.com/projects/agent-router/)<br><kbd>Model Routing</kbd> <kbd>Cost Control</kbd> <kbd>Agent Workflows</kbd> | Local CLI that picks the model, effort and skills for each phase of a Claude Code or Codex task, and explains the choice | Experimental<br>CLI |
+| **[cc-copilot-bridge](https://github.com/FlorianBruniaux/cc-copilot-bridge)** · [ccbridge.bruniaux.com](https://ccbridge.bruniaux.com/) · [Overview](https://www.florian.bruniaux.com/projects/cc-copilot-bridge/)<br><kbd>Provider Routing</kbd> <kbd>Local AI</kbd> <kbd>Context Engineering</kbd> | Route Claude Code to Anthropic, GitHub Copilot or Ollama with Bash aliases. | Maintained<br>CLI router |
+| **[claude-code-plugins](https://github.com/FlorianBruniaux/claude-code-plugins)** · [Overview](https://www.florian.bruniaux.com/projects/claude-code-plugins/)<br><kbd>Agent Extensions</kbd> <kbd>Workflow Automation</kbd> <kbd>Harness</kbd> | 212 Claude Code templates packaged as installable plugins, security-suite, devops-pipeline, code-quality, release-automation, pr-workflow, session-tools, ai-methodology, session-summary. | Active<br>Plugin collection |
+| **[CTX Harness](https://ctxharness.bruniaux.com/)** · [GitHub](https://github.com/FlorianBruniaux/ctxharness) · [Overview](https://www.florian.bruniaux.com/projects/ctxharness/)<br><kbd>Context Engineering</kbd> <kbd>Harness</kbd> <kbd>Validation</kbd> | Deterministic checks for stale agent instructions and inconsistent Claude Code, Codex and MCP configuration. Local CLI and TypeScript library, with CI support. | Maintained<br>CLI |
+| **[flow-lean](https://github.com/FlorianBruniaux/flow-lean)** · [Overview](https://www.florian.bruniaux.com/projects/flow-lean/)<br><kbd>Context Engineering</kbd> <kbd>Prompting</kbd> <kbd>Token Efficiency</kbd> | Task-sensitive output control for Claude Code and Codex, preserving requested detail, factual scope and verification while reducing routine prose | Active<br>Claude Code skill |
+| **[cc-copilot-bridge-rs](https://www.florian.bruniaux.com/projects/cc-copilot-bridge-rs/)**<br><kbd>Rust</kbd> | Planned Rust rewrite of CC-Copilot Bridge for routing coding agents, distributed as a single binary. | Coming soon |
+| **[Agent Router core](https://github.com/FlorianBruniaux/agent-router-core)**<br><kbd>Model Routing</kbd> <kbd>Supply Chain</kbd> <kbd>Rust</kbd> | You want to build the provider-neutral Rust routing CLI from a fixed snapshot with its distribution inventory, SBOM and licence records. Published on 2026-10-22 and not synchronized with the Agent Router repository. | Source snapshot<br>Rust source |
 
 ### Observe & Improve
 
 Inspect sessions, worktrees, and tool usage.
 
-| Project | Use it when | Format |
+| Project | Description | Status & format |
 |---|---|---|
-| **[CCBoard](https://ccboard.bruniaux.com/)** · [GitHub](https://github.com/FlorianBruniaux/ccboard)<br><kbd>Observability</kbd> <kbd>Session Analytics</kbd> <kbd>Monitoring</kbd> | You need a complete visual overview of sessions, activity, and analytics. | TUI + Web |
-| **[CC-Sessions](https://github.com/FlorianBruniaux/cc-sessions)**<br><kbd>Session Search</kbd> <kbd>Local-first</kbd> <kbd>Knowledge Retrieval</kbd> | You need a fast zero-dependency CLI for finding prior decisions or commands. | CLI |
-| **[cc-skill-usage](https://github.com/FlorianBruniaux/cc-skill-usage)**<br><kbd>Skill Analytics</kbd> <kbd>Local-first</kbd> <kbd>Observability</kbd> | You need to distinguish real Skill tool calls from prose mentions. | CLI |
-| **[Worktree Sweep](https://github.com/FlorianBruniaux/wt-sweep)** · [wt-sweep.bruniaux.com](https://wt-sweep.bruniaux.com/)<br><kbd>Git Worktrees</kbd> <kbd>Integration Evidence</kbd> <kbd>Read-only</kbd> | You need to inventory Git worktrees and inspect their commits and local files before planning cleanup. Read-only macOS MVP; backup, restore and removal are unavailable. | Rust CLI |
+| **[ccboard](https://ccboard.bruniaux.com/)** · [GitHub](https://github.com/FlorianBruniaux/ccboard) · [Overview](https://www.florian.bruniaux.com/projects/ccboard/)<br><kbd>Observability</kbd> <kbd>Session Analytics</kbd> <kbd>Monitoring</kbd> | Real-time TUI/Web dashboard for Claude Code monitoring | Active<br>TUI + Web |
+| **[cc-skill-usage](https://github.com/FlorianBruniaux/cc-skill-usage)** · [Overview](https://www.florian.bruniaux.com/projects/cc-skill-usage/)<br><kbd>Skill Analytics</kbd> <kbd>Local-first</kbd> <kbd>Observability</kbd> | Retroactive Claude Code Skill usage analytics from transcripts already on disk, counting real invocations, not prose mentions | Active<br>CLI |
+| **[cc-sessions](https://github.com/FlorianBruniaux/cc-sessions)** · [Overview](https://www.florian.bruniaux.com/projects/cc-sessions/)<br><kbd>Session Search</kbd> <kbd>Local-first</kbd> <kbd>Knowledge Retrieval</kbd> | Fast CLI to search, browse &amp; analyze Claude Code session history | Maintained<br>CLI |
+| **[Worktree Sweep](https://github.com/FlorianBruniaux/wt-sweep)** · [wt-sweep.bruniaux.com](https://wt-sweep.bruniaux.com/) · [Overview](https://www.florian.bruniaux.com/projects/wt-sweep/)<br><kbd>Git Worktrees</kbd> <kbd>Integration Evidence</kbd> <kbd>Read-only</kbd> | Read-only macOS CLI to inventory Git worktrees, compare commits with selected refs, and inspect local files before planning cleanup | Experimental<br>Rust CLI |
 
 ### Secure & Validate
 
 Reduce risk and verify code or configuration quality.
 
-| Project | Use it when | Format |
+| Project | Description | Status & format |
 |---|---|---|
-| **[Deterministic Playbook Runner](https://github.com/FlorianBruniaux/deterministic-playbook-runner)**<br><kbd>Playbooks</kbd> <kbd>Execution Evidence</kbd> <kbd>Local Files</kbd> | You need to execute reviewed file workflows with approval, ordered operations and checked results. Alpha for local files on macOS. | Python CLI |
-| **[agentsec-triage](https://github.com/FlorianBruniaux/agentsec-triage)** · [cc.bruniaux.com](https://cc.bruniaux.com/security/)<br><kbd>Security</kbd> <kbd>Supply Chain</kbd> <kbd>Validation</kbd> | You need a deterministic read-only scanner for a documented campaign or compromise signal. | Security CLI |
-| **[dep-scope](https://github.com/FlorianBruniaux/node-dep-scope)** · [npm](https://www.npmjs.com/package/@florianbruniaux/dep-scope)<br><kbd>Dependency Analysis</kbd> <kbd>Code Quality</kbd> <kbd>Validation</kbd> | You need to find unused package surface, duplicates, or native alternatives. | CLI + MCP |
+| **[dep-scope](https://github.com/FlorianBruniaux/node-dep-scope)** · [npm](https://www.npmjs.com/package/@florianbruniaux/dep-scope) · [Overview](https://www.florian.bruniaux.com/projects/dep-scope/)<br><kbd>Dependency Analysis</kbd> <kbd>Code Quality</kbd> <kbd>Validation</kbd> | Symbol-level dependency analyzer for TypeScript/JavaScript. Tells you which symbols you actually use and whether a native alternative exists. | Maintained<br>CLI + MCP |
+| **[agentsec-triage](https://github.com/FlorianBruniaux/agentsec-triage)** · [cc.bruniaux.com](https://cc.bruniaux.com/security/) · [Overview](https://www.florian.bruniaux.com/projects/agentsec-triage/)<br><kbd>Security</kbd> <kbd>Supply Chain</kbd> <kbd>Validation</kbd> | Deterministic, read-only CLI scanner for documented attacks against developers, software supply chains, and coding-agent configuration | Experimental<br>Security CLI |
 
 ### Learn & Adopt
 
 Choose a learning route for developers or knowledge workers.
 
-| Project | Use it when | Format |
+| Project | Description | Status & format |
 |---|---|---|
-| **[Claude Code Ultimate Guide](https://cc.bruniaux.com/)** · [GitHub](https://github.com/FlorianBruniaux/claude-code-ultimate-guide)<br><kbd>AI Adoption</kbd> <kbd>Context Engineering</kbd> <kbd>Security</kbd> | You need a maintained reference for architecture, workflows, security, and adoption. | Documentation |
-| **[Claude Cowork Guide](https://github.com/FlorianBruniaux/claude-cowork-guide)** · [cowork.bruniaux.com](https://cowork.bruniaux.com/)<br><kbd>AI Adoption</kbd> <kbd>Knowledge Work</kbd> <kbd>Workflows</kbd> | Your work centers on documents, research, analysis, or cross-app tasks rather than software delivery. | Documentation |
+| **[Claude Code Ultimate Guide](https://cc.bruniaux.com/learning/)** · [GitHub](https://github.com/FlorianBruniaux/claude-code-ultimate-guide) · [Overview](https://www.florian.bruniaux.com/projects/claude-code-guide/)<br><kbd>AI Adoption</kbd> <kbd>Context Engineering</kbd> <kbd>Security</kbd> | Open-source Claude Code guide with learning paths, agent harness workflows, security references, quizzes, and bilingual PDF and EPUB editions. | Active<br>Documentation |
+| **[Claude Cowork Guide](https://github.com/FlorianBruniaux/claude-cowork-guide)** · [cowork.bruniaux.com](https://cowork.bruniaux.com/) · [Overview](https://www.florian.bruniaux.com/projects/claude-cowork-guide/)<br><kbd>AI Adoption</kbd> <kbd>Knowledge Work</kbd> <kbd>Workflows</kbd> | Complete guide for non-coders using Claude Desktop with 29 business workflows (FR+EN) &amp; 70 prompts | Active<br>Documentation |
 
 ### Research, Discover & Grow
 
 Turn source material into knowledge, visibility, or discovery.
 
-| Project | Use it when | Format |
+| Project | Description | Status & format |
 |---|---|---|
-| **[yt-insights](https://github.com/FlorianBruniaux/youtube-video-insights)** · [PyPI](https://pypi.org/project/yt-insights/)<br><kbd>Research</kbd> <kbd>Local Corpus</kbd> <kbd>Knowledge Extraction</kbd> | You need transcripts, structured insights, local search, and repeatable reports from video sources. | CLI |
-| **[Paper Insights](https://github.com/FlorianBruniaux/paper-insights)**<br><kbd>Research</kbd> <kbd>Scientific Papers</kbd> <kbd>Citations</kbd> | You need arXiv metadata search and traceable citations alongside video research. Experimental; human relevance review is pending. | CLI |
-| **[Search Console MCP](https://github.com/FlorianBruniaux/google-search-console-mcp)** · [search-console.bruniaux.com](https://search-console.bruniaux.com/)<br><kbd>SEO</kbd> <kbd>Analytics</kbd> <kbd>Growth</kbd> | You need an agent-accessible interface for cross-engine SEO analysis, indexing, and site diagnostics. | MCP server |
-| **[StarMapper](https://github.com/FlorianBruniaux/starmapper)** · [starmapper.bruniaux.com](https://starmapper.bruniaux.com/)<br><kbd>GitHub Discovery</kbd> <kbd>Audience</kbd> <kbd>Visualization</kbd> | You want an interactive view of repository audience and geographic reach. | Web app |
-| **[github-roast-tpc](https://github.com/FlorianBruniaux/github-roast-tpc)**<br><kbd>Profile Audit</kbd> <kbd>GitHub</kbd> <kbd>SEO</kbd> | You want README, recruiter-signal, AI-marker, and profile-visibility feedback from a Claude Code plugin. | Claude Code plugin |
+| **[Search Console MCP](https://github.com/FlorianBruniaux/google-search-console-mcp)** · [search-console.bruniaux.com](https://search-console.bruniaux.com/) · [Overview](https://www.florian.bruniaux.com/projects/gsc-mcp/)<br><kbd>SEO</kbd> <kbd>Analytics</kbd> <kbd>Growth</kbd> | MCP tools for Google Search Console, Bing Webmaster Tools, GA4, CrUX, IndexNow, and public-page SEO analysis with explicit evidence limits. | Active<br>MCP server |
+| **[StarMapper](https://github.com/FlorianBruniaux/starmapper)** · [starmapper.bruniaux.com](https://starmapper.bruniaux.com/) · [Overview](https://www.florian.bruniaux.com/projects/starmapper/)<br><kbd>GitHub Discovery</kbd> <kbd>Audience</kbd> <kbd>Visualization</kbd> | Explore archived GitHub stargazer maps and map repository contributors. | Active<br>Web app |
+| **[github-roast-tpc](https://github.com/FlorianBruniaux/github-roast-tpc)** · [Overview](https://www.florian.bruniaux.com/projects/github-roast-tpc/)<br><kbd>Profile Audit</kbd> <kbd>GitHub</kbd> <kbd>SEO</kbd> | Claude Code plugin that audits a GitHub profile through its author's intent, README review, AI-marker detection, recruiter signals, and SEO advice | Active<br>Claude Code plugin |
+| **[Paper Insights](https://github.com/FlorianBruniaux/paper-insights)** · [Overview](https://www.florian.bruniaux.com/projects/paper-insights/)<br><kbd>Research</kbd> <kbd>Scientific Papers</kbd> <kbd>Citations</kbd> | Build a local scientific literature corpus from arXiv metadata. Search titles and abstracts with SQLite FTS5, organize collections, and export traceable citations. The scientific literature companion to yt-insights; human relevance review is pending. | Experimental<br>CLI |
+| **[yt-insights](https://github.com/FlorianBruniaux/youtube-video-insights)** · [PyPI](https://pypi.org/project/yt-insights/) · [Overview](https://www.florian.bruniaux.com/projects/yt-insights/)<br><kbd>Research</kbd> <kbd>Local Corpus</kbd> <kbd>Knowledge Extraction</kbd> | Point it at a YouTube channel and get structured insights per video plus an aggregate report. Extracts key takeaways, tools mentioned, and actionable advice. Also scores Short moments with timestamps for clip extraction. | Active<br>CLI |
+
+### Other work
+
+Additional projects from my portfolio.
+
+| Project | Description | Status & format |
+|---|---|---|
+| **[Bel Étage](https://www.bel-etage.bruniaux.com/)** · [Overview](https://www.florian.bruniaux.com/projects/beletage/)<br><kbd>TypeScript</kbd> <kbd>Web</kbd> | Portfolio website for my wife, an interior architect | Active |
 <!-- END GENERATED OPEN SOURCE GALAXY -->
 
 ---
