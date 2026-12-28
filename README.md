@@ -31,6 +31,8 @@ I specialise in harness and context engineering. I build the shared instructions
 
 [All talks and podcasts](https://www.florian.bruniaux.com/media/#appearances) · [Invite me to speak](https://www.florian.bruniaux.com/contact/?topic=speaking#contact-form) · [Mentions of my work](https://www.florian.bruniaux.com/mentions/)
 
+<!-- BEGIN PORTFOLIO MEDIA -->
+
 | Date | Event | Topic & resources |
 |---|---|---|
 | Dec 15, 2026 | 🇫🇷 Cyber Power Night | **Le procès d’un agent IA** · I played the AI lead in a mock trial about a customer service agent that could issue refunds on its own. [Event poster](https://www.florian.bruniaux.com/images/media/power-night-2026-12-15.png) |
@@ -64,6 +66,8 @@ I specialise in harness and context engineering. I build the shared instructions
 - 🇫🇷 [Message à caractère informatique](https://www.clever.cloud/fr/podcast/) with Clever Cloud · Podcast release date to be announced
 - 🇫🇷 Live session with Xavier Pestel (Xavki) · Date to be announced
 
+<!-- END PORTFOLIO MEDIA -->
+
 ---
 
 ## 📬 Blog & Guides
@@ -74,6 +78,8 @@ I write about AI-assisted engineering: how agents get their context, how teams v
 
 ### Recent articles
 
+<!-- BEGIN PORTFOLIO ARTICLES -->
+
 | Published | Article |
 |---|---|
 | Nov 17, 2026 | [AI speeds up production. Who helps teams keep up?](https://www.florian.bruniaux.com/blog/articles/ai-speeds-up-production-teams/) |
@@ -82,7 +88,11 @@ I write about AI-assisted engineering: how agents get their context, how teams v
 | Nov 5, 2026 | [From tokens to product value, after the Insitoo live](https://www.florian.bruniaux.com/blog/articles/insitoo-tokens-product-value/) |
 | Nov 4, 2026 | [Context engineering and code review with Bruno Soulez](https://www.florian.bruniaux.com/blog/articles/reviewing-less-code/) |
 
+<!-- END PORTFOLIO ARTICLES -->
+
 ### Published series
+
+<!-- BEGIN PORTFOLIO SERIES -->
 
 25 articles and guides across four series. Each series page gives the full reading order.
 
@@ -93,7 +103,24 @@ I write about AI-assisted engineering: how agents get their context, how teams v
 | **[Context Engineering](https://www.florian.bruniaux.com/blog/series/context-engineering/)** | 6 | Context drift, instruction systems, tool choices and portability. |
 | **[Designing Agent Output](https://www.florian.bruniaux.com/blog/series/designing-agent-output/)** | 2 | Flow Lean skills, output styles and checks for their actual behavior. |
 
-### Guides & reports
+<!-- END PORTFOLIO SERIES -->
+
+### Recent guides & reports
+
+<!-- BEGIN PORTFOLIO GUIDES -->
+
+| Published | Guide or report |
+|---|---|
+| Nov 17, 2026 | [My Chief AI Officer playbook](https://www.florian.bruniaux.com/guides/chief-ai-officer-playbook/) |
+| Nov 17, 2026 | [I don’t trust my AI-generated pull requests · PR #4518](https://www.florian.bruniaux.com/guides/generated-pull-requests-genai-days-nantes/) |
+| Oct 14, 2026 | [Dev With AI 2026: what changes in developers’ work](https://www.florian.bruniaux.com/guides/dev-with-ai-2026-en/) · Report |
+| Oct 14, 2026 | [Designing a bounded review loop](https://www.florian.bruniaux.com/guides/bounded-code-review-loop/) |
+| Oct 14, 2026 | [Operating a multi-reviewer system safely](https://www.florian.bruniaux.com/guides/multi-reviewer-code-review-system/) |
+
+<!-- END PORTFOLIO GUIDES -->
+
+<details>
+<summary><strong>Selected guides and companion resources</strong></summary>
 
 - **[My Chief AI Officer playbook](https://www.florian.bruniaux.com/guides/chief-ai-officer-playbook/)** includes 7 worksheets to help a team choose an AI use case, check the results and decide whether to continue.
 - **[I don’t trust my AI-generated pull requests](https://www.florian.bruniaux.com/guides/generated-pull-requests-genai-days-nantes/)** follows Méthode Aristote’s PR #4518 through 3 commits and 2 corrections. [Version française](https://www.florian.bruniaux.com/guides/pull-requests-generees-genai-days-nantes/)
@@ -105,6 +132,8 @@ I write about AI-assisted engineering: how agents get their context, how teams v
 - **One source configures Claude Code and Codex**: shared instructions, immutable releases and skill routing. [English](https://www.florian.bruniaux.com/guides/claude-code-codex-config/) · [Français](https://www.florian.bruniaux.com/guides/claude-code-codex-config-fr/).
 - **From code to merge**: my Dev With AI talk, with slides, examples and section recaps. [English](https://www.florian.bruniaux.com/guides/from-code-to-merge/) · [Français](https://www.florian.bruniaux.com/guides/du-code-au-merge/).
 - **Dev With AI 2026**: conference synthesis and an illustrated report with a TL;DR for each talk. [English guide](https://www.florian.bruniaux.com/guides/dev-with-ai-2026-en/) · [Guide français](https://www.florian.bruniaux.com/guides/dev-with-ai-2026/) · [Full report EN](https://www.florian.bruniaux.com/reports/dev-with-ai-2026-en.html) · [Dossier complet FR](https://www.florian.bruniaux.com/reports/dev-with-ai-2026.html).
+
+</details>
 
 If you land here from a guide page or an article, starring the repo is the best way to see when something new ships.
 
@@ -127,11 +156,11 @@ Run file workflows from reviewed Markdown. An operator approves the contract, a 
 
 ### [Claude Code Ultimate Guide](https://github.com/FlorianBruniaux/claude-code-ultimate-guide)
 Comprehensive resource for AI-assisted development with Claude Code. Documentation-as-product: 473 quiz questions (17 categories), 13 whitepapers (566 pages, FR+EN), 57 recap cards, threat database with 166 catalogued malicious skills/CVEs.
-**7,700+ stars** · **970+ forks** · [cc.bruniaux.com](https://cc.bruniaux.com)
+[cc.bruniaux.com](https://cc.bruniaux.com) · <!-- BEGIN PORTFOLIO GUIDE_STATS -->**7,700+ stars** · **970+ forks**<!-- END PORTFOLIO GUIDE_STATS -->
 
 ### [RTK - Rust Token Killer](https://github.com/rtk-ai/rtk)
 CLI proxy that compresses the output of common dev commands (Git, GitHub CLI, Cargo, pnpm, Vitest, Playwright, Docker, Kubernetes) before it reaches the agent. The project reports 60-90% fewer tokens on that output; whole-task studies are collected on [cc.bruniaux.com/token-savings](https://cc.bruniaux.com/token-savings/).
-**91,000+ stars** · First contributor and main contributor in Q1 2026, then evangelist · [rtk-ai.app](https://www.rtk-ai.app)
+First contributor and main contributor in Q1 2026, then evangelist · [rtk-ai.app](https://www.rtk-ai.app) · <!-- BEGIN PORTFOLIO RTK_STATS -->**91,000+ stars**<!-- END PORTFOLIO RTK_STATS -->
 
 ### [Agent Router](https://github.com/FlorianBruniaux/agent-router)
 Local Rust CLI that picks the model, effort and skills for each phase of a Claude Code or Codex task (plan, execute, verify) and explains why. Limits are checked before scoring, decisions replay to the same receipt, and nothing runs without an approved digest. Experimental: offline routing works; no measured cost gain is claimed yet.
@@ -280,6 +309,8 @@ Turn source material into knowledge, visibility, or discovery.
 
 Open a series to see every published part, in reading order.
 
+<!-- BEGIN PORTFOLIO WRITING -->
+
 <details>
 <summary><strong>Engineering the Review Loop</strong> · 8 parts</summary>
 
@@ -336,6 +367,8 @@ Open a series to see every published part, in reading order.
 - 2/2 · [Claude selected my output style. Then ignored it](https://www.florian.bruniaux.com/blog/articles/claude-code-output-styles/)
 
 </details>
+
+<!-- END PORTFOLIO WRITING -->
 
 **Standalone**
 

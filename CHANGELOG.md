@@ -4,6 +4,7 @@
 
 ### Added
 
+- [Daily portfolio sync](docs/profile-sync.md) for appearances, articles, guides, series and GitHub milestones. The profile workflow only publishes changed README sections.
 - Agent Router core in the build route of the profile catalog and the
   20-project Mermaid map: the public Rust source snapshot published on
   2026-10-22, marked as not synchronized with the Agent Router repository.

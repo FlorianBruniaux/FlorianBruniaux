@@ -1,0 +1,42 @@
+name: Sync portfolio profile
+on:
+  schedule:
+    - cron: '23 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-portfolio-profile
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.repository == 'FlorianBruniaux/FlorianBruniaux' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - run: node --test tests/sync-profile.test.mjs
+      - name: Read public portfolio and GitHub counts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/sync-profile.mjs --write
+      - name: Check generated sections and publish only README changes
+        run: |
+          node scripts/ecosystem.mjs profile --file README.md
+          git diff --check -- README.md
+          if git diff --quiet -- README.md; then
+            echo "Profile already up to date" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'docs(profile): sync published portfolio content' -- README.md
+          git push origin HEAD:main
+          git log -1 --oneline >> "$GITHUB_STEP_SUMMARY"
