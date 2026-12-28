@@ -22,21 +22,21 @@ jobs:
         with:
           node-version: 24
           package-manager-cache: false
-      - run: node --test tests/sync-profile.test.mjs
+      - run: node --test
       - name: Read public portfolio and GitHub counts
         env:
           GH_TOKEN: ${{ github.token }}
         run: node scripts/sync-profile.mjs --write
-      - name: Check generated sections and publish only README changes
+      - name: Check generated sections and publish profile changes
         run: |
           node scripts/ecosystem.mjs profile --file README.md
-          git diff --check -- README.md
-          if git diff --quiet -- README.md; then
+          git diff --check -- README.md ecosystem/portfolio-projects.json
+          if git diff --quiet -- README.md ecosystem/portfolio-projects.json; then
             echo "Profile already up to date" >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'docs(profile): sync published portfolio content' -- README.md
+          git commit -m 'docs(profile): sync published portfolio content' -- README.md ecosystem/portfolio-projects.json
           git push origin HEAD:main
           git log -1 --oneline >> "$GITHUB_STEP_SUMMARY"

@@ -1,11 +1,13 @@
 #!/usr/bin/env node
 
+import { projectCatalog } from './portfolio-projects.mjs'
 import { readFileSync, writeFileSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 
 const scriptDirectory = dirname(fileURLToPath(import.meta.url))
 const defaultManifestPath = resolve(scriptDirectory, '../ecosystem/projects.json')
+export const portfolioPath = resolve(scriptDirectory, '../ecosystem/portfolio-projects.json')
 const RTK_GITHUB = 'https://github.com/rtk-ai/rtk'
 const RTK_WEBSITE = 'https://www.rtk-ai.app/'
 const PROFILE_START = '<!-- BEGIN GENERATED OPEN SOURCE GALAXY -->'
@@ -141,6 +143,19 @@ function mermaidId(value) {
   return value.replaceAll('-', '_')
 }
 
+function portfolioRow(project) {
+  const { name, github, website, page, lifecycle, tags, format, description } = project
+  const primary = (project.profile_link === 'website' && website) || github || website || page
+  const links = [`**[${name}](${primary})**`]
+  if (github && github !== primary) links.push(`[GitHub](${github})`)
+  if (website && website !== primary) links.push(`[${websiteLabel(website)}](${website})`)
+  if (page && page !== primary) links.push(`[Overview](${page})`)
+  const badges = tags.map(tag => `<kbd>${tag}</kbd>`).join(' ')
+  const summary = project.id === 'rtk' ? description + ' (project estimate)' : description
+  const label = lifecycle === 'snapshot' ? 'Source snapshot' : lifecycle[0].toUpperCase() + lifecycle.slice(1)
+  return `| ${links.join(' · ')}<br>${badges} | ${summary} | ${label}${format ? '<br>' + format : ''} |`
+}
+
 function renderProfileMap(manifest) {
   const routeNodes = manifest.routes.flatMap((route, index) => {
     const routeId = mermaidId(route.id)
@@ -161,7 +176,7 @@ function renderProfileMap(manifest) {
     '```mermaid',
     'flowchart TB',
     '  accTitle: AI engineering ecosystem map',
-    `  accDescr: Five routes connect the ecosystem hub to all ${manifest.projects.length} projects`,
+    `  accDescr: ${manifest.routes.length === 5 ? 'Five' : manifest.routes.length} routes connect the ecosystem hub to all ${manifest.projects.length} projects`,
     '  hub(["AI engineering ecosystem"])',
     ...routeNodes,
     '  classDef hub fill:#f97316,color:#111827,stroke:#fb923c,stroke-width:3px',
@@ -175,6 +190,7 @@ function renderProfileMap(manifest) {
 }
 
 export function renderProfile(manifest) {
+  const spotlight = manifest.projects.find(p => p.id === 'deterministic-playbook-runner' && p.github && !isSoon(p))
   const routeLinks = manifest.routes
     .map((route) => `[${route.title}](#${githubAnchor(route.title)})`)
     .join(' · ')
@@ -183,6 +199,7 @@ export function renderProfile(manifest) {
     const rows = manifest.projects
       .filter((project) => project.route === route.id)
       .map((project) => {
+        if (manifest.portfolio) return portfolioRow(project)
         const websitePrimary = !isSoon(project) && project.profile_link === 'website'
         const website = websitePrimary ? ` · [GitHub](${project.github})` : project.website ? ` · [${websiteLabel(project.website)}](${project.website})` : ''
         const soon = isSoon(project) ? ' · Soon' : ''
@@ -197,7 +214,7 @@ export function renderProfile(manifest) {
       '',
       route.description,
       '',
-      '| Project | Use it when | Format |',
+      manifest.portfolio ? '| Project | Description | Status & format |' : '| Project | Use it when | Format |',
       '|---|---|---|',
       rows,
     ].join('\n')
@@ -206,14 +223,16 @@ export function renderProfile(manifest) {
   return [
     '## Open-source galaxy',
     '',
-    'Choose a route based on the outcome you need. Each project appears once under its primary route; the labels show its secondary angles.',
+    manifest.portfolio ? '[Browse all projects](https://www.florian.bruniaux.com/projects/), including source-available tools and other work.' : 'Choose a route based on the outcome you need. Each project appears once under its primary route; the labels show its secondary angles.',
     '',
     routeLinks,
     '',
     renderProfileMap(manifest),
     '',
-    '> **Project spotlight: [Deterministic Playbook Runner](https://github.com/FlorianBruniaux/deterministic-playbook-runner).** Run reviewed Markdown file workflows with operator approval and verified execution receipts. Alpha for local files on macOS.',
-    '',
+    ...(spotlight ? [
+      `> **Project spotlight: [Deterministic Playbook Runner](${spotlight.github}).** Run reviewed Markdown file workflows with operator approval and verified execution receipts. Alpha for local files on macOS.`,
+      '',
+    ] : []),
     ...sections.flatMap((section, index) => index === 0 ? [section] : ['', section]),
   ].join('\n')
 }
@@ -282,6 +301,13 @@ export function renderLanding(manifest) {
   ].join('\n')
 }
 
+export function syncProjects(source, projects, manifest = validateManifest(loadManifest())) {
+  const body = renderProfile(projectCatalog(manifest, projects))
+  const old = source.slice(source.indexOf(PROFILE_START) + PROFILE_START.length, source.indexOf(PROFILE_END))
+  if (old.includes('<!--')) throw new Error('Overlapping project markers')
+  return replaceMarkedSection(source, PROFILE_START, PROFILE_END, body)
+}
+
 function optionValue(args, name) {
   const index = args.indexOf(name)
   if (index === -1 || !args[index + 1]) throw new Error(`${name} requires a value`)
@@ -298,7 +324,7 @@ function run() {
   if (command === 'profile') {
     const file = resolve(optionValue(args, '--file'))
     const source = readFileSync(file, 'utf8')
-    const rendered = replaceMarkedSection(source, PROFILE_START, PROFILE_END, renderProfile(manifest))
+    const rendered = syncProjects(source, JSON.parse(readFileSync(portfolioPath, 'utf8')), manifest)
     if (args.includes('--write')) {
       writeFileSync(file, rendered)
       process.stdout.write(`updated ${file}\n`)

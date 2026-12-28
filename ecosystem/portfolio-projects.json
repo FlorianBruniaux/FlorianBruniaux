@@ -1,0 +1,298 @@
+[
+  {
+    "id": "deterministic-playbook-runner",
+    "route": "build-run",
+    "name": "Deterministic Playbook Runner",
+    "description": "Run approved Markdown file workflows with a deterministic Python engine, isolated workers and verified execution receipts. Alpha for local files on macOS.",
+    "status": "experimental",
+    "stack": [
+      "Python",
+      "CLI",
+      "Markdown"
+    ],
+    "github": "https://github.com/FlorianBruniaux/deterministic-playbook-runner",
+    "demo": null
+  },
+  {
+    "id": "rtk",
+    "route": "build-run",
+    "name": "RTK",
+    "description": "CLI proxy that cuts the tokens in shell command output by 60-90%",
+    "status": "active",
+    "stack": [
+      "Rust",
+      "CLI"
+    ],
+    "github": "https://github.com/rtk-ai/rtk",
+    "demo": null
+  },
+  {
+    "id": "agent-router",
+    "route": "build-run",
+    "name": "Agent Router",
+    "description": "Local CLI that picks the model, effort and skills for each phase of a Claude Code or Codex task, and explains the choice",
+    "status": "experimental",
+    "stack": [
+      "Rust",
+      "CLI"
+    ],
+    "github": "https://github.com/FlorianBruniaux/agent-router",
+    "demo": null
+  },
+  {
+    "id": "cc-copilot-bridge",
+    "route": "build-run",
+    "name": "cc-copilot-bridge",
+    "description": "Route Claude Code to Anthropic, GitHub Copilot or Ollama with Bash aliases.",
+    "status": "maintained",
+    "stack": [
+      "Bash"
+    ],
+    "github": "https://github.com/FlorianBruniaux/cc-copilot-bridge",
+    "demo": "https://ccbridge.bruniaux.com/"
+  },
+  {
+    "id": "claude-code-plugins",
+    "route": "build-run",
+    "name": "claude-code-plugins",
+    "description": "212 Claude Code templates packaged as installable plugins, security-suite, devops-pipeline, code-quality, release-automation, pr-workflow, session-tools, ai-methodology, session-summary.",
+    "status": "active",
+    "stack": [
+      "Claude Code",
+      "Plugins",
+      "Markdown"
+    ],
+    "github": "https://github.com/FlorianBruniaux/claude-code-plugins",
+    "demo": null
+  },
+  {
+    "id": "ctxharness",
+    "route": "build-run",
+    "name": "CTX Harness",
+    "description": "Deterministic checks for stale agent instructions and inconsistent Claude Code, Codex and MCP configuration. Local CLI and TypeScript library, with CI support.",
+    "status": "maintained",
+    "stack": [
+      "TypeScript",
+      "CLI",
+      "Node.js"
+    ],
+    "github": "https://github.com/FlorianBruniaux/ctxharness",
+    "demo": "https://ctxharness.bruniaux.com/"
+  },
+  {
+    "id": "flow-lean",
+    "route": "build-run",
+    "name": "flow-lean",
+    "description": "Task-sensitive output control for Claude Code and Codex, preserving requested detail, factual scope and verification while reducing routine prose",
+    "status": "active",
+    "stack": [
+      "Claude Code",
+      "Codex",
+      "Plugins"
+    ],
+    "github": "https://github.com/FlorianBruniaux/flow-lean",
+    "demo": null
+  },
+  {
+    "id": "cc-copilot-bridge-rs",
+    "route": "build-run",
+    "name": "cc-copilot-bridge-rs",
+    "description": "Planned Rust rewrite of CC-Copilot Bridge for routing coding agents, distributed as a single binary.",
+    "status": "coming soon",
+    "stack": [
+      "Rust"
+    ],
+    "github": null,
+    "demo": null
+  },
+  {
+    "id": "ccboard",
+    "route": "observe-improve",
+    "name": "ccboard",
+    "description": "Real-time TUI/Web dashboard for Claude Code monitoring",
+    "status": "active",
+    "stack": [
+      "Rust",
+      "TUI",
+      "Web"
+    ],
+    "github": "https://github.com/FlorianBruniaux/ccboard",
+    "demo": "https://ccboard.bruniaux.com/"
+  },
+  {
+    "id": "cc-skill-usage",
+    "route": "observe-improve",
+    "name": "cc-skill-usage",
+    "description": "Retroactive Claude Code Skill usage analytics from transcripts already on disk, counting real invocations, not prose mentions",
+    "status": "active",
+    "stack": [
+      "Python",
+      "CLI"
+    ],
+    "github": "https://github.com/FlorianBruniaux/cc-skill-usage",
+    "demo": null
+  },
+  {
+    "id": "cc-sessions",
+    "route": "observe-improve",
+    "name": "cc-sessions",
+    "description": "Fast CLI to search, browse & analyze Claude Code session history",
+    "status": "maintained",
+    "stack": [
+      "Rust",
+      "CLI"
+    ],
+    "github": "https://github.com/FlorianBruniaux/cc-sessions",
+    "demo": null
+  },
+  {
+    "id": "wt-sweep",
+    "route": "observe-improve",
+    "name": "Worktree Sweep",
+    "description": "Read-only macOS CLI to inventory Git worktrees, compare commits with selected refs, and inspect local files before planning cleanup",
+    "status": "experimental",
+    "stack": [
+      "Rust",
+      "CLI",
+      "Git"
+    ],
+    "github": "https://github.com/FlorianBruniaux/wt-sweep",
+    "demo": "https://wt-sweep.bruniaux.com/"
+  },
+  {
+    "id": "dep-scope",
+    "route": "secure-validate",
+    "name": "dep-scope",
+    "description": "Symbol-level dependency analyzer for TypeScript/JavaScript. Tells you which symbols you actually use and whether a native alternative exists.",
+    "status": "maintained",
+    "stack": [
+      "TypeScript",
+      "CLI",
+      "AST"
+    ],
+    "github": "https://github.com/FlorianBruniaux/node-dep-scope",
+    "demo": null
+  },
+  {
+    "id": "agentsec-triage",
+    "route": "secure-validate",
+    "name": "agentsec-triage",
+    "description": "Deterministic, read-only CLI scanner for documented attacks against developers, software supply chains, and coding-agent configuration",
+    "status": "experimental",
+    "stack": [
+      "Python",
+      "CLI"
+    ],
+    "github": "https://github.com/FlorianBruniaux/agentsec-triage",
+    "demo": "https://cc.bruniaux.com/security/"
+  },
+  {
+    "id": "claude-code-guide",
+    "route": "learn-adopt",
+    "name": "Claude Code Ultimate Guide",
+    "description": "Open-source Claude Code guide with learning paths, agent harness workflows, security references, quizzes, and bilingual PDF and EPUB editions.",
+    "status": "active",
+    "stack": [
+      "Markdown",
+      "Documentation"
+    ],
+    "github": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide",
+    "demo": "https://cc.bruniaux.com/learning/"
+  },
+  {
+    "id": "claude-cowork-guide",
+    "route": "learn-adopt",
+    "name": "Claude Cowork Guide",
+    "description": "Complete guide for non-coders using Claude Desktop with 29 business workflows (FR+EN) & 70 prompts",
+    "status": "active",
+    "stack": [
+      "Markdown",
+      "Documentation"
+    ],
+    "github": "https://github.com/FlorianBruniaux/claude-cowork-guide",
+    "demo": "https://cowork.bruniaux.com/"
+  },
+  {
+    "id": "gsc-mcp",
+    "route": "research-discover-grow",
+    "name": "Search Console MCP",
+    "description": "MCP tools for Google Search Console, Bing Webmaster Tools, GA4, CrUX, IndexNow, and public-page SEO analysis with explicit evidence limits.",
+    "status": "active",
+    "stack": [
+      "Python",
+      "MCP",
+      "FastMCP"
+    ],
+    "github": "https://github.com/FlorianBruniaux/google-search-console-mcp",
+    "demo": "https://search-console.bruniaux.com/"
+  },
+  {
+    "id": "starmapper",
+    "route": "research-discover-grow",
+    "name": "StarMapper",
+    "description": "Explore archived GitHub stargazer maps and map repository contributors.",
+    "status": "active",
+    "stack": [
+      "Next.js",
+      "MapLibre GL",
+      "Prisma"
+    ],
+    "github": "https://github.com/FlorianBruniaux/starmapper",
+    "demo": "https://starmapper.bruniaux.com/"
+  },
+  {
+    "id": "github-roast-tpc",
+    "route": "research-discover-grow",
+    "name": "github-roast-tpc",
+    "description": "Claude Code plugin that audits a GitHub profile through its author's intent, README review, AI-marker detection, recruiter signals, and SEO advice",
+    "status": "active",
+    "stack": [
+      "Claude Code",
+      "Plugins",
+      "Markdown"
+    ],
+    "github": "https://github.com/FlorianBruniaux/github-roast-tpc",
+    "demo": null
+  },
+  {
+    "id": "paper-insights",
+    "route": "research-discover-grow",
+    "name": "Paper Insights",
+    "description": "Build a local scientific literature corpus from arXiv metadata. Search titles and abstracts with SQLite FTS5, organize collections, and export traceable citations. The scientific literature companion to yt-insights; human relevance review is pending.",
+    "status": "experimental",
+    "stack": [
+      "Python",
+      "SQLite",
+      "FTS5"
+    ],
+    "github": "https://github.com/FlorianBruniaux/paper-insights",
+    "demo": null
+  },
+  {
+    "id": "yt-insights",
+    "route": "research-discover-grow",
+    "name": "yt-insights",
+    "description": "Point it at a YouTube channel and get structured insights per video plus an aggregate report. Extracts key takeaways, tools mentioned, and actionable advice. Also scores Short moments with timestamps for clip extraction.",
+    "status": "active",
+    "stack": [
+      "Python",
+      "CLI",
+      "yt-dlp"
+    ],
+    "github": "https://github.com/FlorianBruniaux/youtube-video-insights",
+    "demo": null
+  },
+  {
+    "id": "beletage",
+    "route": "other-projects",
+    "name": "Bel Étage",
+    "description": "Portfolio website for my wife, an interior architect",
+    "status": "active",
+    "stack": [
+      "TypeScript",
+      "Web"
+    ],
+    "github": null,
+    "demo": "https://www.bel-etage.bruniaux.com/"
+  }
+]

@@ -176,7 +176,7 @@ Read-only Rust CLI for macOS to inventory Git worktrees, check commit relationsh
 [wt-sweep.bruniaux.com](https://wt-sweep.bruniaux.com/) · Source-available (FSL-1.1-ALv2)
 
 ### [StarMapper](https://github.com/FlorianBruniaux/starmapper)
-Map any GitHub repository's stargazers on an interactive world map. Paste a repo URL, get a live geocoded map with clustering, country stats, and an embeddable badge. Next.js + MapLibre + Neon Postgres.
+Explore archived GitHub stargazer maps and map contributors by location. New scans show contributors. Stargazer maps remain available for repositories scanned before July 23, 2026.
 [starmapper.bruniaux.com](https://starmapper.bruniaux.com)
 
 ---

@@ -5,7 +5,7 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import test from 'node:test'
 
-import { loadManifest, validateManifest } from '../scripts/ecosystem.mjs'
+import { loadManifest, portfolioPath, validateManifest } from '../scripts/ecosystem.mjs'
 
 const root = new URL('../', import.meta.url)
 
@@ -104,7 +104,7 @@ test('validate rejects broken identities, routes, relations, and RTK ownership',
   }
 })
 
-test('profile command replaces only the marked section with five route tables', () => {
+test('profile command renders the published projects and the standalone snapshot', () => {
   const directory = mkdtempSync(join(tmpdir(), 'ecosystem-profile-'))
   const file = join(directory, 'README.md')
   writeFileSync(file, [
@@ -134,14 +134,20 @@ test('profile command replaces only the marked section with five route tables', 
     assert.match(rendered, /### Research, Discover & Grow/)
     assert.match(rendered, /\[Research, Discover & Grow\]\(#research-discover--grow\)/)
     assert.doesNotMatch(rendered, /#research,-discover/)
-    assert.match(rendered, /\| Project \| Use it when \| Format \|/)
+    assert.match(rendered, /\| Project \| Description \| Status & format \|/)
     assert.doesNotMatch(rendered, /\| Link \|/)
     assert.match(rendered, /https:\/\/github\.com\/rtk-ai\/rtk/)
     assert.match(rendered, /https:\/\/www\.rtk-ai\.app\//)
     assert.match(rendered, /<kbd>Token Efficiency<\/kbd>/)
 
     const projectRows = rendered.match(/^\| \*\*\[[^\n]+$/gm) ?? []
-    assert.equal(projectRows.length, 21)
+    const projects = JSON.parse(readFileSync(portfolioPath, 'utf8'))
+    const core = loadManifest().projects.find(p => p.id === 'agent-router-core')
+    const extra = projects.some(p => p.id === core.id || p.github === core.github) ? 0 : 1
+    assert.equal(projectRows.length, projects.length + extra)
+    for (const project of projects) {
+      assert.ok(rendered.includes('/projects/' + project.id + '/'), project.id)
+    }
   } finally {
     rmSync(directory, { recursive: true, force: true })
   }

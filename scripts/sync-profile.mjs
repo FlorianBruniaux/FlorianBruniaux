@@ -1,3 +1,4 @@
+import { portfolioPath, syncProjects } from './ecosystem.mjs'
 import assert from 'node:assert/strict'
 import { readFile, writeFile } from 'node:fs/promises'
 import { pathToFileURL } from 'node:url'
@@ -144,7 +145,14 @@ export function sync(source, feed, guide, rtk) {
     const pad = name.endsWith('_STATS') ? '' : '\n\n'
     output = output.slice(0, start) + pad + content + pad + output.slice(stop)
   }
-  return output
+  return syncProjects(output, feed.projects)
+}
+
+export function prepareSync(before, previous, feed, guide, rtk) {
+  const after = sync(before, feed, guide, rtk)
+  const snapshot = JSON.stringify(feed.projects, null, 2) + '\n'
+  assert(feed.projects.length >= JSON.parse(previous).length * 0.75, 'Check unexpected project removal before syncing')
+  return { after, snapshot }
 }
 
 async function json(url) {
@@ -161,16 +169,18 @@ async function json(url) {
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const file = new URL('../README.md', import.meta.url)
-  const [before, feed, guide, rtk] = await Promise.all([
-    readFile(file, 'utf8'), json(site + '/github-profile.json'),
+  const [before, previous, feed, guide, rtk] = await Promise.all([
+    readFile(file, 'utf8'), readFile(portfolioPath, 'utf8'), json(site + '/github-profile.json'),
     json('https://api.github.com/repos/FlorianBruniaux/claude-code-ultimate-guide'),
     json('https://api.github.com/repos/rtk-ai/rtk'),
   ])
-  const after = sync(before, feed, guide, rtk)
-  if (before === after) console.log('Profile already up to date')
+  const { after, snapshot } = prepareSync(before, previous, feed, guide, rtk)
+  if (before === after && previous === snapshot) console.log('Profile already up to date')
   else if (process.argv.includes('--write')) {
     assert.equal(await readFile(file, 'utf8'), before, 'README changed during sync')
-    await writeFile(file, after)
-    console.log('Updated README.md')
+    assert.equal(await readFile(portfolioPath, 'utf8'), previous, 'Project snapshot changed during sync')
+    if (previous !== snapshot) await writeFile(portfolioPath, snapshot)
+    if (before !== after) await writeFile(file, after)
+    console.log('Updated profile from published portfolio')
   } else console.log('Changes available. Run with --write to update README.md.')
 }

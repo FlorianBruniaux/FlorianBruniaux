@@ -4,6 +4,7 @@
 
 ### Added
 
+- Daily project directory and map updates from the public portfolio, including project status and links to the individual project pages.
 - [Daily portfolio sync](docs/profile-sync.md) for appearances, articles, guides, series and GitHub milestones. The profile workflow only publishes changed README sections.
 - Agent Router core in the build route of the profile catalog and the
   20-project Mermaid map: the public Rust source snapshot published on

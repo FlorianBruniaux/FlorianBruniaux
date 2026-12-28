@@ -1,6 +1,6 @@
 # Ecosystem link destinations
 
-`projects.json` feeds the generated sections in the profile and managed project READMEs through `scripts/ecosystem.mjs`.
+`projects.json` owns the related-project links in managed READMEs and the optional metadata used by the profile. The profile directory follows the [published portfolio sync](../docs/profile-sync.md#projects). Its generated snapshot, `portfolio-projects.json`, supplies membership and order. The landing and related-project commands continue to use only the authored manifest.
 
 Set `profile_link` to `website` when the profile should open a project's product or reading site. The generated table keeps a separate GitHub link for source code. The default remains the repository.
 
