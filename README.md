@@ -27,21 +27,60 @@ I specialise in harness and context engineering. I build the shared instructions
 
 ---
 
+## 📺 Talks & Appearances
+
+[All talks and podcasts](https://www.florian.bruniaux.com/media/#appearances) · [Invite me to speak](https://www.florian.bruniaux.com/contact/?topic=speaking#contact-form) · [Mentions of my work](https://www.florian.bruniaux.com/mentions/)
+
+| Date | Event | Topic & resources |
+|---|---|---|
+| Dec 15, 2026 | 🇫🇷 Cyber Power Night | **Le procès d’un agent IA** · I played the AI lead in a mock trial about a customer service agent that could issue refunds on its own. [Event poster](https://www.florian.bruniaux.com/images/media/power-night-2026-12-15.png) |
+| Nov 17, 2026 | 🇬🇧 The CTO Playbook | [AI Coding for CTOs: Harness Engineering When Code Is Cheap](https://www.youtube.com/watch?v=b1sHgiiu-Vw) with Adam Horner · [Apple Podcasts](https://podcasts.apple.com/us/podcast/ep-119-code-is-the-cheap-part-now-harness-engineering/id1756793398?i=1000802400722) · [My Chief AI Officer playbook](https://www.florian.bruniaux.com/guides/chief-ai-officer-playbook/) |
+| Nov 17, 2026 | 🇫🇷 GenAI Days Nantes | [Je n’ai pas confiance dans mes pull-requests générées](https://www.youtube.com/watch?v=9JY7cYculkE) · PR #4518, from the first check to merge · [Guide in English](https://www.florian.bruniaux.com/guides/generated-pull-requests-genai-days-nantes/) · [Guide en français](https://www.florian.bruniaux.com/guides/pull-requests-generees-genai-days-nantes/) |
+| Nov 5, 2026 | 🇫🇷 Insitoo Group | [IA : vos développeurs consomment plus de tokens, pour plus de valeur créée ?](https://www.linkedin.com/feed/update/urn:li:activity:7519018698649563136/) with Thomas Pierrain and Vanessa Gossent, hosted by Damien Cavaillès · [English recap](https://www.florian.bruniaux.com/blog/articles/insitoo-tokens-product-value/) |
+| Nov 4, 2026 | 🇫🇷 IFTTD #383 | [Contexte Engineering : Dresser ses agents IA](https://www.ifttd.io/episodes/contexte-engineering) with Bruno Soulez · [YouTube](https://www.youtube.com/watch?v=Le5K1WheyBE) · [English recap](https://www.florian.bruniaux.com/blog/articles/reviewing-less-code/) |
+
+<details>
+<summary><strong>Earlier talks, podcasts and live sessions</strong> · February to October 2026</summary>
+
+- Oct 30, 2026 🇫🇷 [DevSecOps compilé: debrief with Bruno Soulez](https://www.ifttd.io/episodes/devsecops-exe) @ IFTTD *(podcast, debriefing Tugdual Grall’s original episode)*
+- Oct 16, 2026 🇫🇷 [Coder plus vite avec l’IA, livrer mieux en équipe : du code au merge](https://www.youtube.com/watch?v=u2q0N5JZd8A) @ [AI-Driven Dev](https://www.ai-driven-dev.fr/) *(live)*
+- Oct 12, 2026 🇫🇷 **Coder plus vite avec l’IA, livrer mieux en équipe : du code au merge** @ [Dev With AI](https://devw.ai/conference) *(talk in French)* · [Article & slides (FR)](https://www.florian.bruniaux.com/guides/du-code-au-merge/) · [Article & slides (EN)](https://www.florian.bruniaux.com/guides/from-code-to-merge/) · [Full conference report (FR)](https://www.florian.bruniaux.com/reports/dev-with-ai-2026.html) · [Full conference report (EN)](https://www.florian.bruniaux.com/reports/dev-with-ai-2026-en.html)
+- Oct 8, 2026 🇫🇷 [Where Cloud Native & AI Intersect - The 2026 Stack](https://kubeauto.day/paris) @ KubeAuto Day Paris, with Xavier Pestel (Xavki) *(panel)* · [LinkedIn recap](https://lnkd.in/p/eET6MPBT)
+- Sep 17, 2026 🇫🇷 [Coder 5x plus vite (#79)](https://shows.acast.com/tronche-de-tech/episodes/79-florian-bruniaux-coder-5x-plus-vite) @ Tronche de Tech, with Mathieu Sanchez *(podcast)* · [Watch on YouTube](https://www.youtube.com/watch?v=gHAceskwBFY)
+- Jul 7, 2026 🇫🇷 [Tokens : le nouveau Cloud Waste](https://www.meetup.com/generative-ai-paris/events/315380148/) @ Generative AI Paris, hosted by [WeScale](https://www.wescale.fr/) *(meetup talk)*
+- Jun 16, 2026 🇫🇷 [Ce qui t'ouvre les portes des top startups](https://www.youtube.com/watch?v=X_kmhNzessw) @ GitHub with AI *(live)*
+- Jun 15, 2026 🇫🇷 [Une équipe produit qui shippe avec l’IA : ce que ça veut dire vraiment](https://justaclick.fr/podcast/une-equipe-produit-qui-shippe-avec-lia-ce-que-ca-veut-dire-vraiment-florian-bruniaux/) @ [Just a Click](https://justaclick.fr/podcast/) with Terry Michel *(podcast)*
+- Jun 5, 2026 🇫🇷 [Tokens : le nouveau cloud waste](https://www.youtube.com/watch?v=qeypyX9stp4) @ [Tech Ready Nantes](https://2026.techready.live/) *(talk)*
+- Jun 5, 2026 🇫🇷 [Adoption des agents de code : guide des bonnes pratiques IA](https://www.youtube.com/watch?v=-XjFYTYeVLU) @ [Tech Ready Nantes](https://2026.techready.live/) *(roundtable)*
+- Jun 2026 🇬🇧 [Building the StarMapper MCP App](https://www.youtube.com/watch?v=KFOx4r6uRjA) @ [Alpic](https://alpic.ai/) - live coding with Frédéric Barthelet
+- May 2026 🇫🇷 [Context Rot : optimiser son context engineering](https://www.youtube.com/watch?v=D_XI-NYcSxI) @ [NextLevelRun](https://next-level.run/) *(live)*
+- Mar 2026 🇫🇷 [De CTO avec 30 devs à Solo Engineer boosté à l'IA, GitHub Roast](https://www.youtube.com/watch?v=MDgU0LrGHM0) @ [The Product Crew](https://tpc-recrutement.com/) *(live, source of the [github-roast-tpc](https://github.com/FlorianBruniaux/github-roast-tpc) plugin)*
+- Feb 2026 🇫🇷 [7 mois, 1200 commits, 600 PRs, 50 releases](https://www.youtube.com/watch?v=nfupYzLjFGc) @ [Dev with AI](https://devw.ai/) *(live)*
+
+</details>
+
+### Upcoming
+
+- 🇫🇷 [Message à caractère informatique](https://www.clever.cloud/fr/podcast/) with Clever Cloud · Podcast release date to be announced
+- 🇫🇷 Live session with Xavier Pestel (Xavki) · Date to be announced
+
+---
+
 ## 📬 Blog & Guides
 
 I write about AI-assisted engineering: how agents get their context, how teams verify their work, and what the whole workflow costs.
 
-[All articles](https://www.florian.bruniaux.com/blog/) · [All practical guides](https://www.florian.bruniaux.com/guides/)
+[All articles](https://www.florian.bruniaux.com/blog/) · [All practical guides](https://www.florian.bruniaux.com/guides/) · [Resource library](https://www.florian.bruniaux.com/library/)
 
 ### Recent articles
 
 | Published | Article |
 |---|---|
-| Oct 14, 2026 | [5 AI code reviewers, 1 repository, and what developers did next](https://www.florian.bruniaux.com/blog/articles/ai-code-reviewers-one-repository/) |
-| Oct 14, 2026 | [Turn recurring review comments into tested controls](https://www.florian.bruniaux.com/blog/articles/recurring-review-comments-controls/) |
-| Oct 14, 2026 | [A green review is not a merge gate](https://www.florian.bruniaux.com/blog/articles/your-gate-is-decorative/) |
-| Oct 3, 2026 | [Lean and AI: follow the work until it reaches the user](https://www.florian.bruniaux.com/blog/articles/lean-ai-work-that-reaches-users/) |
-| Sep 30, 2026 | [How to read a token-compression benchmark](https://www.florian.bruniaux.com/blog/articles/reading-token-compression-benchmarks/) |
+| Nov 17, 2026 | [AI speeds up production. Who helps teams keep up?](https://www.florian.bruniaux.com/blog/articles/ai-speeds-up-production-teams/) |
+| Nov 10, 2026 | [5 ways to demonstrate progress with AI agents](https://www.florian.bruniaux.com/blog/articles/5-ways-to-demonstrate-progress-with-ai-agents/) |
+| Nov 9, 2026 | [Livraison agentique : de 530 à 3 jointures pour vérifier un accès](https://www.florian.bruniaux.com/blog/articles/livraison-agentique-droits-temporaires/) (FR) |
+| Nov 5, 2026 | [From tokens to product value, after the Insitoo live](https://www.florian.bruniaux.com/blog/articles/insitoo-tokens-product-value/) |
+| Nov 4, 2026 | [Context engineering and code review with Bruno Soulez](https://www.florian.bruniaux.com/blog/articles/reviewing-less-code/) |
 
 ### Published series
 
@@ -56,6 +95,8 @@ I write about AI-assisted engineering: how agents get their context, how teams v
 
 ### Guides & reports
 
+- **[My Chief AI Officer playbook](https://www.florian.bruniaux.com/guides/chief-ai-officer-playbook/)** includes 7 worksheets to help a team choose an AI use case, check the results and decide whether to continue.
+- **[I don’t trust my AI-generated pull requests](https://www.florian.bruniaux.com/guides/generated-pull-requests-genai-days-nantes/)** follows Méthode Aristote’s PR #4518 through 3 commits and 2 corrections. [Version française](https://www.florian.bruniaux.com/guides/pull-requests-generees-genai-days-nantes/)
 - **[Claude Code Ultimate Guide](https://cc.bruniaux.com/)**: a continuously maintained reference for AI-assisted development. Companion pages cover **[AI FinOps](https://cc.bruniaux.com/finops/)** and **[token-saving tools](https://cc.bruniaux.com/token-savings/)**.
 - **[Claude Cowork Guide](https://cowork.bruniaux.com/)**: AI workflows for knowledge workers and non-technical users.
 - **[Claude Code security: the attack surface few teams audit](https://www.florian.bruniaux.com/guides/claude-code-attack-surface/)**: review hooks, connected tools and the permissions they receive.
@@ -86,11 +127,11 @@ Run file workflows from reviewed Markdown. An operator approves the contract, a 
 
 ### [Claude Code Ultimate Guide](https://github.com/FlorianBruniaux/claude-code-ultimate-guide)
 Comprehensive resource for AI-assisted development with Claude Code. Documentation-as-product: 473 quiz questions (17 categories), 13 whitepapers (566 pages, FR+EN), 57 recap cards, threat database with 166 catalogued malicious skills/CVEs.
-**6,000+ stars** · **790+ forks** · [cc.bruniaux.com](https://cc.bruniaux.com)
+**7,700+ stars** · **970+ forks** · [cc.bruniaux.com](https://cc.bruniaux.com)
 
 ### [RTK - Rust Token Killer](https://github.com/rtk-ai/rtk)
 CLI proxy that compresses the output of common dev commands (Git, GitHub CLI, Cargo, pnpm, Vitest, Playwright, Docker, Kubernetes) before it reaches the agent. The project reports 60-90% fewer tokens on that output; whole-task studies are collected on [cc.bruniaux.com/token-savings](https://cc.bruniaux.com/token-savings/).
-**82,000+ stars** · First contributor and main contributor in Q1 2026, then evangelist · [rtk-ai.app](https://www.rtk-ai.app)
+**91,000+ stars** · First contributor and main contributor in Q1 2026, then evangelist · [rtk-ai.app](https://www.rtk-ai.app)
 
 ### [Agent Router](https://github.com/FlorianBruniaux/agent-router)
 Local Rust CLI that picks the model, effort and skills for each phase of a Claude Code or Codex task (plan, execute, verify) and explains why. Limits are checked before scoring, decisions replay to the same receipt, and nothing runs without an approved digest. Experimental: offline routing works; no measured cost gain is claimed yet.
@@ -235,37 +276,6 @@ Turn source material into knowledge, visibility, or discovery.
 
 ---
 
-## 📺 Talks & Appearances
-
-### Upcoming
-
-- 🔜 Nov 5, 2026 🇫🇷 [IA : vos développeurs consomment plus de tokens, pour plus de valeur créée ?](https://www.linkedin.com/posts/un-d%C3%A9veloppeur-peut-%C3%AAtre-tr%C3%A8s-tokenvore-ugcPost-7519018697538072576-95ak/) @ [Insitoo Group](https://www.linkedin.com/company/insitoo/), with Thomas Pierrain and Vanessa Gossent *(live webinar)*
-- 🔜 Nov 17, 2026 🇫🇷 [Je n’ai pas confiance dans mes pull-requests générées](https://genai-days-nantes.com/programme/harness-context-engineering) @ [GenAI Days Nantes](https://genai-days-nantes.com/) *(talk)*
-- 🔜 Dec 15, 2026 🇫🇷 **Un agent IA va être jugé** @ Power Night, Courbevoie, 18:30 Paris time *(roundtable, participating as Lead AI)* · [Appearance details](https://www.florian.bruniaux.com/media/)
-- 🔜 🇬🇧 [The CTO Playbook](https://www.thectoplaybook.com/podcast), with Adam Horner *(podcast, release date to be announced)*
-- 🔜 🇫🇷 [Message à caractère informatique](https://www.clever.cloud/fr/podcast/) @ Clever Cloud *(podcast, release date to be announced)*
-- 🔜 🇫🇷 Upcoming appearance with Xavier Pestel (Xavki), details to be announced
-
-### Replays & past appearances
-
-- Nov 4, 2026 🇫🇷 [Contexte Engineering : Dresser ses agents IA (#383)](https://www.ifttd.io/episodes/contexte-engineering) @ IFTTD, with Bruno Soulez *(podcast)* · [Watch on YouTube](https://www.youtube.com/watch?v=Le5K1WheyBE)
-- Oct 30, 2026 🇫🇷 [DevSecOps compilé: debrief with Bruno Soulez](https://www.ifttd.io/episodes/devsecops-exe) @ IFTTD *(podcast, debriefing Tugdual Grall’s original episode)*
-- Oct 16, 2026 🇫🇷 [Coder plus vite avec l’IA, livrer mieux en équipe : du code au merge](https://www.youtube.com/watch?v=u2q0N5JZd8A) @ [AI-Driven Dev](https://www.ai-driven-dev.fr/) *(live)*
-- Oct 12, 2026 🇫🇷 **Coder plus vite avec l’IA, livrer mieux en équipe : du code au merge** @ [Dev With AI](https://devw.ai/conference) *(talk in French)* · [Article & slides (FR)](https://www.florian.bruniaux.com/guides/du-code-au-merge/) · [Article & slides (EN)](https://www.florian.bruniaux.com/guides/from-code-to-merge/) · [Full conference report (FR)](https://www.florian.bruniaux.com/reports/dev-with-ai-2026.html) · [Full conference report (EN)](https://www.florian.bruniaux.com/reports/dev-with-ai-2026-en.html)
-- Oct 8, 2026 🇫🇷 [Where Cloud Native & AI Intersect - The 2026 Stack](https://kubeauto.day/paris) @ KubeAuto Day Paris, with Xavier Pestel (Xavki) *(panel)* · [LinkedIn recap](https://lnkd.in/p/eET6MPBT)
-- Sep 2026 🇫🇷 [Coder 5x plus vite (#79)](https://shows.acast.com/tronche-de-tech/episodes/79-florian-bruniaux-coder-5x-plus-vite) @ Tronche de Tech, with Mathieu Sanchez *(podcast)* · [Watch on YouTube](https://www.youtube.com/watch?v=gHAceskwBFY)
-- Jul 7, 2026 🇫🇷 [Tokens : le nouveau Cloud Waste](https://www.meetup.com/generative-ai-paris/events/315380148/) @ Generative AI Paris, hosted by [WeScale](https://www.wescale.fr/) *(meetup talk)*
-- Jun 2026 🇬🇧 [Building the StarMapper MCP App](https://www.youtube.com/watch?v=KFOx4r6uRjA) @ [Alpic](https://alpic.ai/) - live coding with Frédéric Barthelet
-- Jun 2026 🇫🇷 [Ce qui t'ouvre les portes des top startups](https://www.youtube.com/watch?v=X_kmhNzessw) @ GitHub with AI *(live)*
-- Jun 2026 🇫🇷 [Tokens : le nouveau cloud waste](https://techready.live/talks/talk-tokens-cloud-waste/) @ [Tech Ready Nantes](https://techready.live/) *(talk)*
-- Jun 2026 🇫🇷 [Adoption des agents de code : bonnes pratiques IA](https://techready.live/talks/table-ronde-2/) @ [Tech Ready Nantes](https://techready.live/) *(roundtable)*
-- May 2026 🇫🇷 [Context Rot : optimiser son context engineering](https://www.youtube.com/watch?v=D_XI-NYcSxI) @ [NextLevelRun](https://next-level.run/) *(live)*
-- Apr 2026 🇫🇷 [Une équipe produit qui shippe avec l'IA with Terry Michel](https://justaclick.fr/podcast/une-equipe-produit-qui-shippe-avec-lia-ce-que-ca-veut-dire-vraiment-florian-bruniaux/) @ [Just a Click](https://justaclick.fr/podcast/) *(podcast)*
-- Mar 2026 🇫🇷 [De CTO avec 30 devs à Solo Engineer boosté à l'IA, GitHub Roast](https://www.youtube.com/watch?v=MDgU0LrGHM0) @ [The Product Crew](https://tpc-recrutement.com/) *(live, source of the [github-roast-tpc](https://github.com/FlorianBruniaux/github-roast-tpc) plugin)*
-- Feb 2026 🇫🇷 [7 mois, 1200 commits, 600 PRs, 50 releases](https://www.youtube.com/watch?v=nfupYzLjFGc) @ [Dev with AI](https://devw.ai/) *(live)*
-
----
-
 ## ✍️ Writing
 
 Open a series to see every published part, in reading order.
@@ -352,7 +362,7 @@ As Founding AI Engineer at [Méthode Aristote](https://methode-aristote.fr/) fro
 
 **12+ years:** Developer → Team Lead → EM → VP Engineering → CTO → back to hands-on by choice.
 
-**Why hands-on?** After a decade leading teams (4-150 people, managed up to 30 engineers), I deliberately stepped back to sharpen my technical edge. Leadership is more effective when grounded in current engineering reality. In the first 3 months of 2026, that bet produced 10+ open-source projects, 5,000+ stars on my own, plus core contributions to RTK (82,000+ stars).
+**Why hands-on?** After a decade leading teams (4-150 people, managed up to 30 engineers), I deliberately stepped back to sharpen my technical edge. Leadership is more effective when grounded in current engineering reality. In the first 3 months of 2026, that bet produced 10+ open-source projects, 5,000+ stars on my own, plus core contributions to [RTK](https://github.com/rtk-ai/rtk).
 
 **Leadership experience:**
 - Built and scaled engineering teams from scratch (early-stage → Series A → scale-up)

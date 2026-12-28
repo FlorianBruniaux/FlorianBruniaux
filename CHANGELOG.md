@@ -19,6 +19,7 @@
 
 ### Changed
 
+- Move recent appearances above the blog and keep older sessions in a collapsible archive. Add the November replays, Cyber Power Night, both Tech Ready recordings and a speaker enquiry link. Refresh the latest articles, guides and GitHub counts (2026-12-28).
 - Link CTX Harness to its verified product site on the profile (2026-11-19), with GitHub retained as a secondary link. Keep the website preference in the canonical manifest so regeneration preserves it.
 - Link Agent Router to its public repository, made public on 2026-10-28;
   remove its coming-soon status while keeping the experimental, no-measured-gain
