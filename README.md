@@ -150,17 +150,19 @@ If you land here from a guide page or an article, starring the repo is the best 
 
 ## What I Build
 
+<!-- BEGIN PORTFOLIO WHAT_I_BUILD -->
+
 ### [Deterministic Playbook Runner](https://github.com/FlorianBruniaux/deterministic-playbook-runner)
 Run file workflows from reviewed Markdown. An operator approves the contract, a broker executes the permitted steps, and a verifier checks the outputs and authenticated receipts. The default worker is a fixed Python client. An optional LLM cannot authorize operations or declare completion.
 **Alpha** · Local files on macOS · Python 3.11+ · MIT · [French walkthrough](https://github.com/FlorianBruniaux/deterministic-playbook-runner/blob/main/docs/write-a-playbook.fr.md)
 
 ### [Claude Code Ultimate Guide](https://github.com/FlorianBruniaux/claude-code-ultimate-guide)
 Comprehensive resource for AI-assisted development with Claude Code. Documentation-as-product: 473 quiz questions (17 categories), 13 whitepapers (566 pages, FR+EN), 57 recap cards, threat database with 166 catalogued malicious skills/CVEs.
-[cc.bruniaux.com](https://cc.bruniaux.com) · <!-- BEGIN PORTFOLIO GUIDE_STATS -->**7,700+ stars** · **970+ forks**<!-- END PORTFOLIO GUIDE_STATS -->
+[cc.bruniaux.com](https://cc.bruniaux.com) · **7,700+ stars** · **970+ forks**
 
 ### [RTK - Rust Token Killer](https://github.com/rtk-ai/rtk)
 CLI proxy that compresses the output of common dev commands (Git, GitHub CLI, Cargo, pnpm, Vitest, Playwright, Docker, Kubernetes) before it reaches the agent. The project reports 60-90% fewer tokens on that output; whole-task studies are collected on [cc.bruniaux.com/token-savings](https://cc.bruniaux.com/token-savings/).
-First contributor and main contributor in Q1 2026, then evangelist · [rtk-ai.app](https://www.rtk-ai.app) · <!-- BEGIN PORTFOLIO RTK_STATS -->**91,000+ stars**<!-- END PORTFOLIO RTK_STATS -->
+First contributor and main contributor in Q1 2026, then evangelist · [rtk-ai.app](https://www.rtk-ai.app) · **91,000+ stars**
 
 ### [Agent Router](https://github.com/FlorianBruniaux/agent-router)
 Local Rust CLI that picks the model, effort and skills for each phase of a Claude Code or Codex task (plan, execute, verify) and explains why. Limits are checked before scoring, decisions replay to the same receipt, and nothing runs without an approved digest. Experimental: offline routing works; no measured cost gain is claimed yet.
@@ -178,6 +180,8 @@ Read-only Rust CLI for macOS to inventory Git worktrees, check commit relationsh
 ### [StarMapper](https://github.com/FlorianBruniaux/starmapper)
 Explore archived GitHub stargazer maps and map contributors by location. New scans show contributors. Stargazer maps remain available for repositories scanned before July 23, 2026.
 [starmapper.bruniaux.com](https://starmapper.bruniaux.com)
+
+<!-- END PORTFOLIO WHAT_I_BUILD -->
 
 ---
 

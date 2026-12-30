@@ -14,7 +14,16 @@ function fixture() {
     url: 'https://example.org/' + i, upcoming: false, links: [] }))
   return {
     version: 1, media,
-    projects: JSON.parse(readFileSync(new URL('../ecosystem/portfolio-projects.json', import.meta.url))),
+    featuredProjects: [
+      { id: 'rtk', title: 'RTK', description: 'CLI proxy.' },
+      { id: 'ctxharness', title: 'CTX Harness', description: 'Check instructions.' },
+    ],
+    projects: [
+      ['rtk', 'rtk-ai/rtk'], ['ctxharness', 'FlorianBruniaux/ctxharness'],
+      ['agent-router', 'FlorianBruniaux/agent-router'], ['claude-code-guide', 'FlorianBruniaux/claude-code-ultimate-guide'],
+      ['another-project', 'example/another-project'],
+    ].map(([id, repo]) => ({ id, name: id, route: 'build-run', description: 'Project description.',
+      github: 'https://github.com/' + repo, demo: null, status: 'active', stack: [] })),
     articles: five(i => reading('blog/articles', i)), guides: five(i => reading('guides', i)),
     series: [{ title: 'Review', url: '/blog/series/review/', parts: [
       { title: 'Second', part: 2, url: '/guides/second/' }, { title: 'First', part: 1, url: '/blog/articles/first/' },
@@ -86,4 +95,48 @@ test('a substantial catalog drop stops the entire update, smaller removals are r
   assert.deepEqual(JSON.parse(snapshot), feed.projects)
   feed.projects = feed.projects.slice(0, 1)
   assert.throws(() => prepareSync(after, snapshot, feed, stats, stats), /unexpected project removal/)
+})
+
+const buildSection = readme => readme.split('<!-- BEGIN PORTFOLIO WHAT_I_BUILD -->')[1].split('<!-- END PORTFOLIO WHAT_I_BUILD -->')[0]
+const titles = readme => [...buildSection(readme).matchAll(/^### \[([^\]]+)\]/gm)].map(match => match[1])
+
+test('What I Build follows the home selection and pins the guide once at the end', () => {
+  const feed = fixture()
+  const guide = 'Claude Code Ultimate Guide'
+  const first = run(feed)
+  assert.deepEqual(titles(first), ['RTK', 'CTX Harness', guide])
+  feed.featuredProjects.reverse()
+  feed.featuredProjects.unshift({ id: 'claude-code-guide', title: guide, description: 'Guide.' })
+  const second = run(feed, first)
+  assert.deepEqual(titles(second), ['CTX Harness', 'RTK', guide])
+  assert.equal(run(feed, second), second)
+  feed.featuredProjects = [{ id: 'agent-router', title: 'Agent Router', description: 'Explain each choice.' }]
+  feed.projects = feed.projects.filter(p => p.id !== 'claude-code-guide')
+  const last = run(feed, second)
+  assert.deepEqual(titles(last), ['Agent Router', guide])
+  assert.match(buildSection(last), /Explain each choice\./)
+  assert.match(buildSection(last), /FlorianBruniaux\/claude-code-ultimate-guide\)/)
+  assert.doesNotMatch(buildSection(last), /91,000/)
+})
+
+test('the guide stays unique when the portfolio changes its slug', () => {
+  const feed = fixture()
+  feed.projects.find(p => p.id === 'claude-code-guide').id = 'new-guide-slug'
+  feed.featuredProjects.unshift({ id: 'new-guide-slug', title: 'Guide', description: 'Guide.' })
+  assert.deepEqual(titles(run(feed)), ['RTK', 'CTX Harness', 'Claude Code Ultimate Guide'])
+})
+
+test('incomplete or inconsistent home selections cannot overwrite the profile', () => {
+  for (const change of [
+    f => { delete f.featuredProjects }, f => { f.featuredProjects = [] },
+    f => { f.featuredProjects.push(f.featuredProjects[0]) },
+    f => { f.featuredProjects[0].id = 'unknown' },
+    f => { f.featuredProjects[0].description = 'bad\nline' },
+    f => { f.projects.find(p => p.id === 'rtk').status = 'coming soon' },
+  ]) {
+    const feed = fixture()
+    change(feed)
+    assert.throws(() => run(feed))
+  }
+  assert.throws(() => run(fixture(), source.replace('BEGIN PORTFOLIO WHAT_I_BUILD', 'missing')))
 })

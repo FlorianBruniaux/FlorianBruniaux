@@ -124,6 +124,39 @@ function count(n, unit) {
   return (Math.floor(n / unit) * unit).toLocaleString('en-US') + '+'
 }
 
+function whatIBuild(feed, guide, rtk) {
+  const guideRepo = 'https://github.com/FlorianBruniaux/claude-code-ultimate-guide'
+  const projects = new Map(list(feed.projects).map(project => [project.id, project]))
+  const guideProject = feed.projects.find(p => p.github?.toLowerCase().replace(/\/$/, '') === guideRepo.toLowerCase())
+    ?? projects.get('claude-code-guide')
+  const featured = list(feed.featuredProjects)
+  unique(featured, item => item.id)
+  const sections = featured.filter(item => item.id !== 'claude-code-guide' && item.id !== guideProject?.id).map(({ id, title, description }) => {
+    const project = projects.get(id)
+    assert(project && project.status !== 'coming soon', 'Unpublished featured project')
+    const destination = project.github ?? project.demo ?? '/projects/' + id + '/'
+    const links = []
+    if (project.status === 'experimental') links.push('**Experimental**')
+    if (project.github && project.demo) links.push(link(new URL(project.demo).hostname, project.demo))
+    if (id === 'deterministic-playbook-runner') {
+      links.push(link('French walkthrough', 'https://github.com/FlorianBruniaux/deterministic-playbook-runner/blob/main/docs/write-a-playbook.fr.md'))
+    }
+    if (id === 'rtk') {
+      links.push(link('rtk-ai.app', 'https://www.rtk-ai.app/'), '**' + count(rtk.stargazers_count, 1000) + ' stars**')
+    }
+    return ['### ' + link(title, destination), text(description), links.join(' · ')].filter(Boolean).join('\n\n')
+  })
+
+  // Keep the guide available even if it leaves both the homepage and directory.
+  const description = guideProject?.description ?? 'Workflows, templates and exercises for using Claude Code in a codebase.'
+  sections.push([
+    '### ' + link('Claude Code Ultimate Guide', guideRepo),
+    text(description),
+    link('cc.bruniaux.com', 'https://cc.bruniaux.com/') + ' · **' + count(guide.stargazers_count, 100) + ' stars** · **' + count(guide.forks_count, 10) + ' forks**',
+  ].join('\n\n'))
+  return sections.join('\n\n')
+}
+
 export function sync(source, feed, guide, rtk) {
   assert.equal(feed.version, 1)
   const blocks = {
@@ -131,8 +164,7 @@ export function sync(source, feed, guide, rtk) {
     ARTICLES: recent(feed.articles, false),
     GUIDES: recent(feed.guides, true),
     ...seriesBlocks(feed.series),
-    GUIDE_STATS: '**' + count(guide.stargazers_count, 100) + ' stars** · **' + count(guide.forks_count, 10) + ' forks**',
-    RTK_STATS: '**' + count(rtk.stargazers_count, 1000) + ' stars**',
+    WHAT_I_BUILD: whatIBuild(feed, guide, rtk),
   }
   let output = source
   for (const [name, content] of Object.entries(blocks)) {
@@ -142,16 +174,16 @@ export function sync(source, feed, guide, rtk) {
     const start = output.indexOf(begin) + begin.length
     const stop = output.indexOf(end)
     assert(stop >= start && !output.slice(start, stop).includes('<!--'), 'Overlapping markers ' + name)
-    const pad = name.endsWith('_STATS') ? '' : '\n\n'
+    const pad = '\n\n'
     output = output.slice(0, start) + pad + content + pad + output.slice(stop)
   }
   return syncProjects(output, feed.projects)
 }
 
 export function prepareSync(before, previous, feed, guide, rtk) {
+  assert(list(feed.projects).length >= JSON.parse(previous).length * 0.75, 'Check unexpected project removal before syncing')
   const after = sync(before, feed, guide, rtk)
   const snapshot = JSON.stringify(feed.projects, null, 2) + '\n'
-  assert(feed.projects.length >= JSON.parse(previous).length * 0.75, 'Check unexpected project removal before syncing')
   return { after, snapshot }
 }
 

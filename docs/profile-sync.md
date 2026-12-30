@@ -5,9 +5,11 @@
 - Publish appearances, dates and recordings in the portfolio’s `src/data/media.ts`. Set `upcoming` to false once the appearance is confirmed. Supply the replay in `url`, or use `profileUrl` for a dedicated recording or poster. A profile override takes precedence until removed. Set `language` to `en` for English sessions.
 - The [public feed](https://www.florian.bruniaux.com/github-profile.json) selects five recent articles and five recent guides or reports, preferring published English translations. It also supplies the English series in reading order. Edit series focus copy in `scripts/sync-profile.mjs`.
 - Counts come from the public GitHub repositories. The guide rounds down to the nearest 100 stars and 10 forks. RTK rounds down to the nearest 1,000 stars. Changing numbers below these thresholds do not trigger commits.
-- Keep hand-edited copy outside the paired `BEGIN PORTFOLIO` and `END PORTFOLIO` comments in README.md. The project table and diagram between the `GENERATED OPEN SOURCE GALAXY` markers are also automated. The introductory project selection in **What I Build** stays hand-edited except for its counters.
+- Keep hand-edited copy outside the paired `BEGIN PORTFOLIO` and `END PORTFOLIO` comments in README.md. The project table and diagram between the `GENERATED OPEN SOURCE GALAXY` markers are also automated.
 
 ## Projects
+
+**What I Build** follows the English titles, descriptions and order of the [homepage projects](https://www.florian.bruniaux.com/#open-source). Edit the portfolio’s `src/data/home-projects.ts` to change both. The feed exposes this selection as `featuredProjects`. The profile always places the Claude Code Ultimate Guide once at the end, even when it also appears on the homepage. Removing a card leaves the project in the full directory as long as it remains published.
 
 The public feed supplies the English project names, descriptions, status, destinations and order from the [directory](https://www.florian.bruniaux.com/projects/). New projects without a category appear under **Other work**. Upcoming projects link only to their public portfolio page. Remove a project from the portfolio to remove it from this directory. The separately published Agent Router core snapshot remains until it has its own entry.
 
