@@ -152,34 +152,41 @@ If you land here from a guide page or an article, starring the repo is the best 
 
 <!-- BEGIN PORTFOLIO WHAT_I_BUILD -->
 
+### [RTK, Rust Token Killer](https://github.com/rtk-ai/rtk)
+
+I contributed heavily to RTK’s code early on. This Rust proxy reduces the volume of command output passed to agents.
+
+[rtk-ai.app](https://www.rtk-ai.app/) · **91,000+ stars**
+
 ### [Deterministic Playbook Runner](https://github.com/FlorianBruniaux/deterministic-playbook-runner)
-Run file workflows from reviewed Markdown. An operator approves the contract, a broker executes the permitted steps, and a verifier checks the outputs and authenticated receipts. The default worker is a fixed Python client. An optional LLM cannot authorize operations or declare completion.
-**Alpha** · Local files on macOS · Python 3.11+ · MIT · [French walkthrough](https://github.com/FlorianBruniaux/deterministic-playbook-runner/blob/main/docs/write-a-playbook.fr.md)
 
-### [Claude Code Ultimate Guide](https://github.com/FlorianBruniaux/claude-code-ultimate-guide)
-Comprehensive resource for AI-assisted development with Claude Code. Documentation-as-product: 473 quiz questions (17 categories), 13 whitepapers (566 pages, FR+EN), 57 recap cards, threat database with 166 catalogued malicious skills/CVEs.
-[cc.bruniaux.com](https://cc.bruniaux.com) · **7,700+ stars** · **970+ forks**
+Run file workflows from approved Markdown, then verify the results and receipts. Local alpha for macOS.
 
-### [RTK - Rust Token Killer](https://github.com/rtk-ai/rtk)
-CLI proxy that compresses the output of common dev commands (Git, GitHub CLI, Cargo, pnpm, Vitest, Playwright, Docker, Kubernetes) before it reaches the agent. The project reports 60-90% fewer tokens on that output; whole-task studies are collected on [cc.bruniaux.com/token-savings](https://cc.bruniaux.com/token-savings/).
-First contributor and main contributor in Q1 2026, then evangelist · [rtk-ai.app](https://www.rtk-ai.app) · **91,000+ stars**
+**Experimental** · [French walkthrough](https://github.com/FlorianBruniaux/deterministic-playbook-runner/blob/main/docs/write-a-playbook.fr.md)
+
+### [CTX Harness](https://github.com/FlorianBruniaux/ctxharness)
+
+Check project instructions and supported Claude Code, Codex and MCP configuration.
+
+[ctxharness.bruniaux.com](https://ctxharness.bruniaux.com/)
+
+### [AgentSec Triage](https://github.com/FlorianBruniaux/agentsec-triage)
+
+Scan a local repository in read-only mode for traces of documented attacks in dependencies and agent configuration.
+
+**Experimental** · [cc.bruniaux.com](https://cc.bruniaux.com/security/)
 
 ### [Agent Router](https://github.com/FlorianBruniaux/agent-router)
-Local Rust CLI that picks the model, effort and skills for each phase of a Claude Code or Codex task (plan, execute, verify) and explains why. Limits are checked before scoring, decisions replay to the same receipt, and nothing runs without an approved digest. Experimental: offline routing works; no measured cost gain is claimed yet.
-**Public repository** · Build from source with Rust 1.85+ · Source-available (FSL-1.1-ALv2)
 
-### [Search Console MCP](https://search-console.bruniaux.com/)
-Connect Claude, Codex, and other MCP clients to Google Search Console, Bing Webmaster Tools, GA4, CrUX, and public-page analysis through 81 structured tools.
-**[Open the bilingual product site](https://search-console.bruniaux.com/)** · [Documentation](https://search-console.bruniaux.com/docs/) · [GitHub](https://github.com/FlorianBruniaux/google-search-console-mcp) · [PyPI](https://pypi.org/project/gsc-mcp-tools/)
+Choose a model, effort level and skills for each phase of a Claude Code or Codex task. The tool explains each choice.
 
-### [Worktree Sweep](https://github.com/FlorianBruniaux/wt-sweep)
+**Experimental**
 
-Read-only Rust CLI for macOS to inventory Git worktrees, check commit relationships against selected refs, and inspect local files. A commit can be integrated while untracked or ignored files still need preservation. Backup, restore and removal are unavailable in this MVP.
-[wt-sweep.bruniaux.com](https://wt-sweep.bruniaux.com/) · Source-available (FSL-1.1-ALv2)
+### [Claude Code Ultimate Guide](https://github.com/FlorianBruniaux/claude-code-ultimate-guide)
 
-### [StarMapper](https://github.com/FlorianBruniaux/starmapper)
-Explore archived GitHub stargazer maps and map contributors by location. New scans show contributors. Stargazer maps remain available for repositories scanned before July 23, 2026.
-[starmapper.bruniaux.com](https://starmapper.bruniaux.com)
+Open-source Claude Code guide with learning paths, agent harness workflows, security references, quizzes, and bilingual PDF and EPUB editions.
+
+[cc.bruniaux.com](https://cc.bruniaux.com/) · **7,800+ stars** · **970+ forks**
 
 <!-- END PORTFOLIO WHAT_I_BUILD -->
 
