@@ -156,7 +156,7 @@ If you land here from a guide page or an article, starring the repo is the best 
 
 I contributed heavily to RTK’s code early on. This Rust proxy reduces the volume of command output passed to agents.
 
-[rtk-ai.app](https://www.rtk-ai.app/) · **91,000+ stars**
+[rtk-ai.app](https://www.rtk-ai.app/) · **92,000+ stars**
 
 ### [Deterministic Playbook Runner](https://github.com/FlorianBruniaux/deterministic-playbook-runner)
 
